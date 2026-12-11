@@ -30,6 +30,17 @@ void advisor_core_encode(const tank_t *t, int idx, char *out, size_t n);
  * receives prompt+generated token count for tok/s accounting. */
 goal_t advisor_core_infer(const char *state, int *tokens_out);
 
+enum { ADVISOR_PROMPT_BYTES = 400, ADVISOR_INPUT_TOKENS = 60, ADVISOR_OUTPUT_TOKENS = 3 };
+typedef struct {
+    char prompt[ADVISOR_PROMPT_BYTES];
+    int input_ids[ADVISOR_INPUT_TOKENS], output_ids[ADVISOR_OUTPUT_TOKENS];
+    int input_count, output_count;
+    char output_text[ADVISOR_PROMPT_BYTES];
+} advisor_core_trace_t;
+
+/* Optional observation of the exact input and generated tokens from this call. */
+goal_t advisor_core_infer_traced(const char *state, int *tokens_out, advisor_core_trace_t *trace);
+
 /* the distribution layer knobs: sampling on (the model's own distribution,
  * T = 1) or greedy. Never a fallback - the model owns the decision either
  * way; sampling just stops collapsing its variety into the mode. */

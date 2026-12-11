@@ -131,12 +131,18 @@ const float *advisor_core_last_probs(void) { return g_last_p; }
 bool advisor_core_damaged(void) { return g_damaged; }
 
 goal_t advisor_core_infer(const char *state, int *tokens_out) {
+    return advisor_core_infer_traced(state, tokens_out, NULL);
+}
+
+goal_t advisor_core_infer_traced(const char *state, int *tokens_out, advisor_core_trace_t *trace) {
     goal_t g = { GOAL_COUNT, 5, 1.0f, GOAL_COUNT };   /* GOAL_COUNT = "no change" */
+    if (trace) *trace = (advisor_core_trace_t){0};
     if (!g_model) return g;
-    char prompt[400];
+    char prompt[ADVISOR_PROMPT_BYTES];
     snprintf(prompt, sizeof prompt, "%s ->", state);
-    int toks[64]; int n = word_tok_encode(&g_tok, prompt, toks, 60);
-    int out[8];
+    int toks[ADVISOR_INPUT_TOKENS];
+    int n = word_tok_encode(&g_tok, prompt, toks, ADVISOR_INPUT_TOKENS);
+    int out[ADVISOR_OUTPUT_TOKENS];
     float temp = advisor_core_sample ? advisor_core_temp : 0;
     /* max_out 3 = goal + " urgency" + digit: everything the parser reads;
        each extra token would cost a full weight pass */
@@ -144,8 +150,20 @@ goal_t advisor_core_infer(const char *state, int *tokens_out) {
        batched pass, the digit read from it (q4_model.c); the old three passes otherwise */
     bool two = advisor_core_two_pass && g_urgency_id >= 0;
     int nout = q4_model_decide_follow(g_model, toks, n, g_goal_ids, GOAL_COUNT, temp, &g_rng,
-                                      g_last_p, out, 3, two ? &g_urgency_id : NULL, two ? 1 : 0);
+                                      g_last_p, out, ADVISOR_OUTPUT_TOKENS,
+                                      two ? &g_urgency_id : NULL, two ? 1 : 0);
     if (tokens_out) *tokens_out = n + nout;
+    if (trace) {
+        memcpy(trace->prompt, prompt, strlen(prompt) + 1);
+        memcpy(trace->input_ids, toks, (size_t)n * sizeof *toks);
+        memcpy(trace->output_ids, out, (size_t)nout * sizeof *out);
+        trace->input_count = n;
+        trace->output_count = nout;
+        snprintf(trace->output_text, sizeof trace->output_text, "%s%s%s",
+                 nout > 0 ? word_tok_piece(&g_tok, out[0]) : "",
+                 nout > 1 ? word_tok_piece(&g_tok, out[1]) : "",
+                 nout > 2 ? word_tok_piece(&g_tok, out[2]) : "");
+    }
     /* first token is the goal (one of the candidates); then "urgency <d>" */
     if (nout >= 1)
         for (int i = 0; i < GOAL_COUNT; i++) if (out[0] == g_goal_ids[i]) { g.id = (goal_id_t)i; break; }

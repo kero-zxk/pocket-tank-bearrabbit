@@ -63,6 +63,18 @@ model as the brain, and keeps its own save between runs.
 - `--fast N` runs tended time N× faster, so you can watch fish grow up.
 - `--greedy` turns sampling off (the model always takes its top answer).
 - `--narrate` prints every decision as it is made.
+- `--debug-decisions` writes a detailed local model trace to stderr. Run
+  `./fishsim --narrate --debug-decisions` to start in model mode with the trace
+  enabled. Omit `--debug-decisions` to turn it off. The flag leaves the existing
+  rule/LLM selection alone.
+  - `perceived` is the fish's state when queued. `before` and `after` are taken
+    immediately before the decision is applied and at the end of that simulation
+    tick. The `action` line shows the goal used for that tick, displacement,
+    turn, target speed and pellets eaten.
+  - `model_input` includes the prompt suffix and `input_tokens` includes the
+    start-of-sequence token. `raw_output` and `output_tokens` show what the model
+    returned. `inference_ms` covers tokenization, model evaluation and decoding,
+    excluding the queue wait and movement.
 - `--battery N` starts the pretend battery at N%.
 - `--bg N` sets the background.
 - `--zoom N` and `--fullscreen` size the window.

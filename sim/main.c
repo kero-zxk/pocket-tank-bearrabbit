@@ -4610,6 +4610,7 @@ static void frame_cb(void) {
     tank.ui_cover = tank.hold_light || milestones_view || settings_view || shop_view || battery_view || updates_view || adv_up();   /* a fry's spawning waits */
     adv_tick(dt);
     tank_tick(&tank, dt, llm_active ? advisor_llm : advisor_rules);
+    if (advisor_llm_trace_decisions) advisor_llm_trace_after_tick(&tank);
     {   /* the pretend cell, and the battery page's history fed once a second, as the device feeds it */
         if (sim_bat_state == BAT_ON_BATTERY) sim_bat_pct = fmaxf(0, sim_bat_pct - BAT_DRAIN_DEFAULT / 3600 * dt);
         else if (sim_bat_state == BAT_CHARGING && (sim_bat_pct += BAT_CHARGE_DEFAULT / 3600 * dt) >= 100) { sim_bat_pct = 100; sim_bat_state = BAT_FULL; }
@@ -4852,6 +4853,7 @@ static int selftest_llm(int minutes) {
     float streak[N_FISH_MAX] = {0}, longest_streak = 0; double bored_sum = 0;
     for (int i = 0; i < ticks; i++) {
         tank_tick(&tank, 1.0f / 60.0f, advisor_llm);
+        if (advisor_llm_trace_decisions) advisor_llm_trace_after_tick(&tank);
         progression_tick(&tank, 1.0f / 60.0f);
         SDL_Delay(delay);
         int near_b = 0, near_r = 0, cluster = 0;
@@ -26301,6 +26303,8 @@ static void own_pumpkin_str(void) { tank.sd_unlocks |= SD_ITEM_PUMPKIN; tank_pum
 #include "str2_audit.inc"   /* (0.4.4 audit r2 STR: --selftest-str2-boot, NL-1 in main.c's own loading order at every GRAPHICS level (STR2-1 on HIGH: AUDIT044_FINDINGS=1); --str2-posts, --str2-edge, --str2-pair probes) */
 #include "sbg2.inc"   /* (0.4.4 audit r2 SBG: --sbg2-show <0|1|2>, the big screens' boot show x the night lights; 2 is the control) */
 int main(int argc, char **argv) {
+    for (int a = 1; a < argc; a++)
+        if (strcmp(argv[a], "--debug-decisions") == 0) advisor_llm_trace_decisions = true;
     { extern void render_debug_octo_cache(bool); render_debug_octo_cache(getenv("PT_OCTO_NOCACHE") == NULL); }
     { extern void render_debug_octo_async(bool); render_debug_octo_async(getenv("PT_OCTO_ASYNC") != NULL); }
     octo_debug_sack_cache(getenv("PT_OCTO_NOSACK") == NULL);

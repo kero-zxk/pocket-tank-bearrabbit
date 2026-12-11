@@ -1,0 +1,90 @@
+[decision-debug request=1 uid=fe8f3866 name=bolt]
+  requested_at=0.0460 sim_s delivered_at=0.0860 sim_s recipient_uid=fe8f3866
+  perceived: goal=explore urgency=3 stage=fry x=289.3449 y=93.0628 heading_rad=5.30895 speed=0.0000
+    hunger=4.41908 energy=6.80052 stress=0.41327 curiosity=6.00000 bored=0.00000 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  model_input: zone 2 hunger 4 energy 6 stress 0 curiosity 6 bold 3 social 8 stage fry trust 5 bored 0 food mid 11 friend far 7 bubble mid 4 reef far 6 wall mid 11 last explore time day ->
+  input_tokens: 1 3 33 4 35 5 37 6 31 7 37 8 34 9 39 10 11 15 36 16 31 17 24 42 18 25 38 19 24 35 20 25 37 21 24 42 27 48 28 29 53
+  raw_output: follow_friend urgency 3
+  output_tokens: 47 52 34
+  inference_ms=31.501
+  decision: goal=follow_friend urgency=3 probability=0.762 runner_up=seek_food
+  before: goal=explore urgency=3 stage=fry x=289.3876 y=93.1274 heading_rad=-0.68864 speed=1.0685
+    hunger=4.41994 energy=6.79970 stress=0.39674 curiosity=6.00544 bored=0.01020 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  action: goal=follow_friend urgency=3 dx_px=+0.0274 dy_px=+0.0072 turn_rad=+0.07560 target_speed_px_s=17.9550 pellets_eaten=0
+  after: goal=follow_friend urgency=3 stage=fry x=289.4150 y=93.1346 heading_rad=-0.61304 speed=1.8587
+    hunger=4.42017 energy=6.79948 stress=0.39237 curiosity=6.00499 bored=0.00270 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  delta: hunger=+0.00023 energy=-0.00022 stress=-0.00438 curiosity=-0.00045 bored=-0.00750
+[/decision-debug]
+
+[decision-debug request=2 uid=571cac8d name=mira]
+  requested_at=0.0860 sim_s delivered_at=0.1210 sim_s recipient_uid=571cac8d
+  perceived: goal=explore urgency=3 stage=fry x=99.4193 y=184.5978 heading_rad=-2.87098 speed=1.4651
+    hunger=4.85745 energy=6.12951 stress=1.62290 curiosity=7.50544 bored=0.01020 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  model_input: zone 4 hunger 4 energy 6 stress 1 curiosity 7 bold 8 social 4 stage fry trust 5 bored 0 food mid 2 friend far 5 bubble far 5 reef mid 9 wall mid 11 last explore time day ->
+  input_tokens: 1 3 35 4 35 5 37 6 32 7 38 8 39 9 35 10 11 15 36 16 31 17 24 33 18 25 36 19 25 36 20 24 40 21 24 42 27 48 28 29 53
+  raw_output: inspect_reef urgency 3
+  output_tokens: 51 52 34
+  inference_ms=30.184
+  decision: goal=inspect_reef urgency=3 probability=0.748 runner_up=seek_food
+  before: goal=explore urgency=3 stage=fry x=99.3499 y=184.5312 heading_rad=-2.98618 speed=2.1191
+    hunger=4.85806 energy=6.12907 stress=1.61415 curiosity=7.50832 bored=0.01560 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  action: goal=inspect_reef urgency=3 dx_px=-0.0540 dy_px=-0.0300 turn_rad=-0.05440 target_speed_px_s=26.3752 pellets_eaten=0
+  after: goal=inspect_reef urgency=3 stage=fry x=99.2960 y=184.5012 heading_rad=-3.04058 speed=3.1912
+    hunger=4.85835 energy=6.12885 stress=1.61002 curiosity=7.50790 bored=0.00255 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  delta: hunger=+0.00029 energy=-0.00021 stress=-0.00413 curiosity=-0.00042 bored=-0.01305
+[/decision-debug]
+
+[decision-debug request=3 uid=fe8f3866 name=bolt]
+  requested_at=2.0200 sim_s delivered_at=2.0720 sim_s recipient_uid=fe8f3866
+  perceived: goal=follow_friend urgency=3 stage=fry x=300.9130 y=102.0273 heading_rad=2.78913 speed=34.3630
+    hunger=4.44465 energy=6.76812 stress=0.00000 curiosity=5.95707 bored=0.15915 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  model_input: zone 3 hunger 4 energy 6 stress 0 curiosity 5 bold 3 social 8 stage fry trust 5 bored 0 food near 4 friend far 12 bubble mid 9 reef far 11 wall mid 4 last follow_friend time day ->
+  input_tokens: 1 3 34 4 35 5 37 6 31 7 36 8 34 9 39 10 11 15 36 16 31 17 23 35 18 25 43 19 24 40 20 25 42 21 24 35 27 47 28 29 53
+  raw_output: explore urgency 3
+  output_tokens: 48 52 34
+  inference_ms=36.872
+  decision: goal=explore urgency=3 probability=0.005 runner_up=follow_friend
+  before: goal=follow_friend urgency=3 stage=fry x=299.2475 y=102.6575 heading_rad=2.78398 speed=35.0652
+    hunger=4.44530 energy=6.76707 stress=0.00000 curiosity=5.95579 bored=0.16680 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  action: goal=explore urgency=3 dx_px=-0.5499 dy_px=+0.2606 turn_rad=-0.07560 target_speed_px_s=5.0000 pellets_eaten=0
+  after: goal=explore urgency=3 stage=fry x=298.6976 y=102.9181 heading_rad=2.70838 speed=33.6582
+    hunger=4.44553 energy=6.76670 stress=0.00000 curiosity=5.95723 bored=0.16950 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=1.4690 eaten=0
+  delta: hunger=+0.00023 energy=-0.00037 stress=+0.00000 curiosity=+0.00144 bored=+0.00270
+[/decision-debug]
+
+[decision-debug request=4 uid=571cac8d name=mira]
+  requested_at=4.2730 sim_s delivered_at=4.3430 sim_s recipient_uid=571cac8d
+  perceived: goal=inspect_reef urgency=3 stage=fry x=63.5882 y=241.3351 heading_rad=2.41389 speed=8.9703
+    hunger=4.92879 energy=6.06180 stress=0.19404 curiosity=6.99688 bored=0.62250 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  model_input: zone 4 hunger 4 energy 6 stress 0 curiosity 6 bold 8 social 4 stage fry trust 5 bored 0 food far 5 friend far 6 bubble far 7 reef mid 10 wall near 1 last inspect_reef time day ->
+  input_tokens: 1 3 35 4 35 5 37 6 31 7 37 8 39 9 35 10 11 15 36 16 31 17 25 36 18 25 37 19 25 38 20 24 41 21 23 32 27 51 28 29 53
+  raw_output: inspect_reef urgency 3
+  output_tokens: 51 52 34
+  inference_ms=56.172
+  decision: goal=inspect_reef urgency=3 probability=0.912 runner_up=explore
+  before: goal=inspect_reef urgency=3 stage=fry x=63.1024 y=241.8052 heading_rad=2.47610 speed=8.6080
+    hunger=4.93002 energy=6.06078 stress=0.16358 curiosity=6.97888 bored=0.63330 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  action: goal=inspect_reef urgency=3 dx_px=-0.1153 dy_px=+0.1022 turn_rad=+0.01384 target_speed_px_s=6.8888 pellets_eaten=0
+  after: goal=inspect_reef urgency=3 stage=fry x=62.9871 y=241.9074 heading_rad=2.48994 speed=8.5320
+    hunger=4.93031 energy=6.06054 stress=0.15639 curiosity=6.97463 bored=0.63585 trust=5.00000 bold=0.8802 social=0.3973 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  delta: hunger=+0.00029 energy=-0.00024 stress=-0.00719 curiosity=-0.00425 bored=+0.00255
+[/decision-debug]
+
+[decision-debug request=5 uid=fe8f3866 name=bolt]
+  requested_at=4.3430 sim_s delivered_at=4.3940 sim_s recipient_uid=fe8f3866
+  perceived: goal=explore urgency=3 stage=fry x=278.9600 y=119.3999 heading_rad=2.30771 speed=12.8917
+    hunger=4.47431 energy=6.73310 stress=0.00000 curiosity=6.13755 bored=0.50760 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=-0.0130 eaten=0
+  model_input: zone 2 hunger 4 energy 6 stress 0 curiosity 6 bold 3 social 8 stage fry trust 5 bored 0 food mid 5 friend far 1 bubble mid 9 reef far 12 wall mid 5 last explore time day ->
+  input_tokens: 1 3 33 4 35 5 37 6 31 7 37 8 34 9 39 10 11 15 36 16 31 17 24 36 18 25 32 19 24 40 20 25 43 21 24 36 27 48 28 29 53
+  raw_output: follow_friend urgency 3
+  output_tokens: 47 52 34
+  inference_ms=36.369
+  decision: goal=follow_friend urgency=3 probability=0.812 runner_up=visit_bubbles
+  before: goal=explore urgency=3 stage=fry x=278.5164 y=119.8250 heading_rad=2.30349 speed=13.0284
+    hunger=4.47496 energy=6.73233 stress=0.00000 curiosity=6.14163 bored=0.51525 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=-0.0130 eaten=0
+  action: goal=follow_friend urgency=3 dx_px=-0.1740 dy_px=+0.1470 turn_rad=+0.07140 target_speed_px_s=39.9000 pellets_eaten=0
+  after: goal=follow_friend urgency=3 stage=fry x=278.3423 y=119.9720 heading_rad=2.37489 speed=14.2162
+    hunger=4.47517 energy=6.73207 stress=0.00000 curiosity=6.14121 bored=0.51780 trust=5.00000 bold=0.3466 social=0.8754 lazy=0.2000 hesitate_s=0.0000 eaten=0
+  delta: hunger=+0.00022 energy=-0.00026 stress=+0.00000 curiosity=-0.00042 bored=+0.00255
+[/decision-debug]
+

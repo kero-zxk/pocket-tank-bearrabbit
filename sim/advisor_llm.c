@@ -15,6 +15,8 @@
  * model file and state line that ship on the device. */
 #include "advisor.h"
 #include "advisor_core.h"
+#include <SDL3/SDL_timer.h>
+#include <inttypes.h>
 #include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -27,7 +29,7 @@ static uint8_t    *g_model_bytes = NULL;
 /* one-slot request/response box + pending set */
 static pthread_mutex_t g_mx = PTHREAD_MUTEX_INITIALIZER;
 static pthread_cond_t  g_cv = PTHREAD_COND_INITIALIZER;
-static char   g_req_state[400];
+static char   g_req_state[ADVISOR_PROMPT_BYTES];
 static int    g_req_fish = -1;        /* -1: box empty */
 static goal_t g_resp_goal;
 static int    g_resp_fish = -1;
@@ -38,6 +40,32 @@ static int    g_next = 0;             /* rotation pointer over pending fish */
  * shifts the slots, and a decision asked for the old ones is dropped */
 static uint8_t g_gen, g_req_gen, g_resp_gen;
 bool advisor_llm_narrate = false;     /* --narrate: stream states + decisions */
+bool advisor_llm_trace_decisions = false;
+
+typedef struct {
+    uint64_t id;
+    double clock;
+    fish_t fish;
+} decision_request_t;
+
+typedef struct {
+    decision_request_t request;
+    advisor_core_trace_t model;
+    double inference_ms;
+} decision_trace_t;
+
+typedef struct {
+    decision_trace_t trace;
+    fish_t before;
+    goal_t decision;
+} delivered_trace_t;
+
+/* Request and response metadata travel under the same lock as their slots.
+ * Delivered traces belong to the main thread and are read after tank_tick. */
+static uint64_t g_trace_id;
+static decision_request_t g_req_trace;
+static decision_trace_t g_resp_trace;
+static delivered_trace_t g_delivered[N_FISH_SLOTS];
 
 static void *worker(void *arg) {
     (void)arg;
@@ -45,17 +73,27 @@ static void *worker(void *arg) {
         pthread_mutex_lock(&g_mx);
         while (g_req_fish < 0) pthread_cond_wait(&g_cv, &g_mx);
         int fish = g_req_fish; uint8_t gen = g_req_gen;
-        char state[400];
+        char state[ADVISOR_PROMPT_BYTES];
         strcpy(state, g_req_state);
+        decision_trace_t trace;
+        if (advisor_llm_trace_decisions) trace.request = g_req_trace;
         g_req_fish = -1;
         g_busy = true;
         pthread_mutex_unlock(&g_mx);
 
-        goal_t g = advisor_core_infer(state, NULL);
+        goal_t g;
+        if (advisor_llm_trace_decisions) {
+            uint64_t started = SDL_GetTicksNS();
+            g = advisor_core_infer_traced(state, NULL, &trace.model);
+            trace.inference_ms = (double)(SDL_GetTicksNS() - started) / 1000000.0;
+        } else {
+            g = advisor_core_infer(state, NULL);
+        }
 
         pthread_mutex_lock(&g_mx);
         g_resp_goal = g;
         g_resp_fish = fish; g_resp_gen = gen;
+        if (advisor_llm_trace_decisions) g_resp_trace = trace;
         g_busy = false;
         pthread_mutex_unlock(&g_mx);
     }
@@ -132,6 +170,8 @@ goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
     if (g_resp_fish == fish_idx && g_resp_gen != g_gen) g_resp_fish = -1;   /* asked of the slot's last tenant */
     if (g_resp_fish == fish_idx) {            /* finished decision: deliver on any poll */
         if (g_resp_goal.id < GOAL_COUNT) out = g_resp_goal;
+        if (advisor_llm_trace_decisions)
+            g_delivered[fish_idx] = (delivered_trace_t){g_resp_trace, *f, g_resp_goal};
         g_resp_fish = -1;
         if (advisor_llm_narrate)
             printf("  \033[1;33m-> %s decides: %s urgency %.0f (p=%.2f%s%s)\033[0m\n\n",
@@ -145,6 +185,8 @@ goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
         g_pending[fish_idx] = false;
         g_next = (fish_idx + 1) % N_FISH_SLOTS;
         advisor_core_encode(t, fish_idx, g_req_state, sizeof g_req_state);   /* fresh state */
+        if (advisor_llm_trace_decisions)
+            g_req_trace = (decision_request_t){++g_trace_id, t->clock, *f};
         if (advisor_llm_narrate)
             printf("\033[0;36m%s sees:\033[0m %s\n", t->fish[fish_idx].name, g_req_state);
         g_req_fish = fish_idx; g_req_gen = g_gen;
@@ -152,4 +194,72 @@ goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
     }
     pthread_mutex_unlock(&g_mx);
     return out;
+}
+
+static const char *goal_name(goal_id_t goal) {
+    return goal < GOAL_COUNT ? GOAL_NAMES[goal] : "no_change";
+}
+
+static void trace_fish(const char *label, const fish_t *f) {
+    fprintf(stderr,
+            "  %s: goal=%s urgency=%.0f stage=%s x=%.4f y=%.4f heading_rad=%.5f speed=%.4f\n"
+            "    hunger=%.5f energy=%.5f stress=%.5f curiosity=%.5f bored=%.5f trust=%.5f"
+            " bold=%.4f social=%.4f lazy=%.4f hesitate_s=%.4f eaten=%d\n",
+            label, goal_name(f->goal.id), f->goal.urgency, STAGE_NAMES[f->stage],
+            f->x, f->y, f->heading, f->speed, f->hunger, f->energy, f->stress,
+            f->curiosity, f->bored, f->trust, f->bold, f->sociable, f->lazy,
+            f->hesitate, f->eaten);
+}
+
+static void trace_tokens(const char *label, const int *ids, int count) {
+    fprintf(stderr, "  %s:", label);
+    for (int i = 0; i < count; i++) fprintf(stderr, " %d", ids[i]);
+    fputc('\n', stderr);
+}
+
+void advisor_llm_trace_after_tick(const tank_t *t) {
+    for (int i = 0; i < N_FISH_SLOTS; i++) {
+        delivered_trace_t *delivery = &g_delivered[i];
+        const decision_trace_t *trace = &delivery->trace;
+        const decision_request_t *request = &trace->request;
+        if (!request->id) continue;
+
+        const fish_t *before = &delivery->before, *after = &t->fish[i];
+        goal_t decision = delivery->decision;
+        /* tank_tick hands the accepted goal to update_fish. The goal after
+         * movement can differ, e.g. if the post-meal reflex picks a new one. */
+        goal_t action = decision.id < GOAL_COUNT ? decision : before->goal;
+        fprintf(stderr, "[decision-debug request=%" PRIu64 " uid=%08" PRIx32 " name=%s]\n",
+                request->id, request->fish.uid, request->fish.name);
+        fprintf(stderr, "  requested_at=%.4f sim_s delivered_at=%.4f sim_s recipient_uid=%08" PRIx32 "\n",
+                request->clock, t->clock, before->uid);
+        trace_fish("perceived", &request->fish);
+        fprintf(stderr, "  model_input: %s\n", trace->model.prompt);
+        trace_tokens("input_tokens", trace->model.input_ids, trace->model.input_count);
+        /* The generated word pieces already include their leading spaces. */
+        fprintf(stderr, "  raw_output:%s\n", trace->model.output_text);
+        trace_tokens("output_tokens", trace->model.output_ids, trace->model.output_count);
+        fprintf(stderr, "  inference_ms=%.3f\n", trace->inference_ms);
+        fprintf(stderr, "  decision: goal=%s urgency=%.0f probability=%.3f runner_up=%s\n",
+                goal_name(decision.id), decision.urgency, decision.confidence, goal_name(decision.runner_up));
+        trace_fish("before", before);
+        if (after->uid == before->uid) {
+            float turn = after->heading - before->heading;
+            fprintf(stderr,
+                    "  action: goal=%s urgency=%.0f dx_px=%+.4f dy_px=%+.4f turn_rad=%+.5f"
+                    " target_speed_px_s=%.4f pellets_eaten=%d\n",
+                    goal_name(action.id), action.urgency, after->x - before->x, after->y - before->y,
+                    atan2f(sinf(turn), cosf(turn)), after->target_speed, after->eaten - before->eaten);
+            trace_fish("after", after);
+            fprintf(stderr, "  delta: hunger=%+.5f energy=%+.5f stress=%+.5f curiosity=%+.5f bored=%+.5f\n",
+                    after->hunger - before->hunger, after->energy - before->energy,
+                    after->stress - before->stress, after->curiosity - before->curiosity,
+                    after->bored - before->bored);
+        } else {
+            fprintf(stderr, "  action: goal=%s urgency=%.0f\n  after: fish left its slot during this tick\n",
+                    goal_name(action.id), action.urgency);
+        }
+        fputs("[/decision-debug]\n\n", stderr);
+        delivery->trace.request.id = 0;
+    }
 }

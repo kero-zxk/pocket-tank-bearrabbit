@@ -19,5 +19,7 @@ bool advisor_llm_init(const char *model_path, const char *tok_path);
 goal_t advisor_llm(const tank_t *t, int fish_idx, bool request);
 void advisor_llm_debug(const tank_t *t, int fish_idx);
 extern bool advisor_llm_narrate;   /* stream "fish sees / decides" to stdout */
+extern bool advisor_llm_trace_decisions; /* desktop flag; set before starting the worker */
+void advisor_llm_trace_after_tick(const tank_t *t);
 
 #endif
