@@ -160,25 +160,35 @@ static int pick_next(const tank_t *t) {
 }
 
 goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
+    goal_t decision;
+    if (advisor_llm_poll(t, fish_idx, request, &decision) && decision.id < GOAL_COUNT)
+        return decision;
+    return t->fish[fish_idx].goal;
+}
+
+bool advisor_llm_poll(const tank_t *t, int fish_idx, bool request, goal_t *decision) {
     const fish_t *f = &t->fish[fish_idx];
-    goal_t out = f->goal;                     /* default: no change yet */
-    if (!g_loaded) return out;
+    if (!g_loaded) return false;
+    bool delivered = false;
 
     pthread_mutex_lock(&g_mx);
     if (t->roster_shift != g_gen) { g_gen = t->roster_shift;   /* (slots shifted - an arrival shifts none: its decisions stand, R-seam F5) */
         memset(g_pending, 0, sizeof g_pending); if (g_resp_gen != g_gen) g_resp_fish = -1; }
     if (g_resp_fish == fish_idx && g_resp_gen != g_gen) g_resp_fish = -1;   /* asked of the slot's last tenant */
     if (g_resp_fish == fish_idx) {            /* finished decision: deliver on any poll */
-        if (g_resp_goal.id < GOAL_COUNT) out = g_resp_goal;
+        delivered = true;
+        *decision = g_resp_goal;
         if (advisor_llm_trace_decisions)
             g_delivered[fish_idx] = (delivered_trace_t){g_resp_trace, *f, g_resp_goal};
         g_resp_fish = -1;
-        if (advisor_llm_narrate)
+        if (advisor_llm_narrate) {
+            goal_t out = decision->id < GOAL_COUNT ? *decision : f->goal;
             printf("  \033[1;33m-> %s decides: %s urgency %.0f (p=%.2f%s%s)\033[0m\n\n",
                    t->fish[fish_idx].name,
                    out.id < GOAL_COUNT ? GOAL_NAMES[out.id] : "?", out.urgency, out.confidence,
                    out.confidence < 0.6f ? ", torn vs " : "",
                    out.confidence < 0.6f && out.runner_up < GOAL_COUNT ? GOAL_NAMES[out.runner_up] : "");
+        }
     }
     if (request) g_pending[fish_idx] = true;
     if (!g_busy && g_req_fish < 0 && g_pending[fish_idx] && pick_next(t) == fish_idx) {
@@ -193,7 +203,7 @@ goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
         pthread_cond_signal(&g_cv);
     }
     pthread_mutex_unlock(&g_mx);
-    return out;
+    return delivered;
 }
 
 static const char *goal_name(goal_id_t goal) {
@@ -218,6 +228,10 @@ static void trace_tokens(const char *label, const int *ids, int count) {
 }
 
 void advisor_llm_trace_after_tick(const tank_t *t) {
+    advisor_llm_trace_after_tick_with_actions(t, NULL);
+}
+
+void advisor_llm_trace_after_tick_with_actions(const tank_t *t, const goal_t actions[N_FISH_SLOTS]) {
     for (int i = 0; i < N_FISH_SLOTS; i++) {
         delivered_trace_t *delivery = &g_delivered[i];
         const decision_trace_t *trace = &delivery->trace;
@@ -229,6 +243,7 @@ void advisor_llm_trace_after_tick(const tank_t *t) {
         /* tank_tick hands the accepted goal to update_fish. The goal after
          * movement can differ, e.g. if the post-meal reflex picks a new one. */
         goal_t action = decision.id < GOAL_COUNT ? decision : before->goal;
+        if (actions) action = actions[i];
         fprintf(stderr, "[decision-debug request=%" PRIu64 " uid=%08" PRIx32 " name=%s]\n",
                 request->id, request->fish.uid, request->fish.name);
         fprintf(stderr, "  requested_at=%.4f sim_s delivered_at=%.4f sim_s recipient_uid=%08" PRIx32 "\n",

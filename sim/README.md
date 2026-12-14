@@ -93,3 +93,46 @@ example `./fishsim --selftest-shop`. The ones that use the real model need
 
 CI runs the same checks on Linux. `tools/check_linux.sh` reproduces that run
 in Docker.
+
+## Pocket Forest experiment
+
+Run `make` and then `./fishsim --forest` from `sim/`. Both characters ask the
+shipped v4 model. Close the window, or press **Q** or **Esc**, to end the run.
+
+The [forest scenery](../assets/forest/scenery) uses a transparent tree layer and
+separate sprites for the stump, pond and both leaf beds. The window clears to a
+dark color, then draws the tree layer, props, food and characters. The stump's
+base follows the left interest point. The pond and leaf beds are centered on
+the other interest point and the two rest spots.
+
+The build uses Python 3's standard library to compile the two
+`animations.json` files in [assets/forest/characters](../assets/forest/characters)
+into timing tables. The graphical Forest mode loads the corresponding PNG
+strips with SDL 3.4 or newer. Changes to the timing tables require `make`.
+Replacement PNGs with the same frame dimensions and counts are read at launch.
+
+`forest_draw()` reads each character's phase and position after the world
+tick. `forest_sprite_draw()` uses elapsed time in that phase to select a
+frame, aligns its ground anchor to the character's feet, and blends it onto
+the RGB565 canvas. The art keeps its authored facing, including the rabbit's
+left-facing rest. Play can add a visual vertical offset to a frame while the
+world tick supplies the character's route.
+
+The [food sprites](../assets/forest/food) are 16×16 transparent PNGs. Dumplings
+appear at the top and bottom food spots, with nian gao in the center.
+`forest_food_draw()` aligns each sprite's center to its food spot. Both foods
+use the same simulation rules. A serving disappears when eaten and returns
+to the same spot after 18 seconds of simulation time.
+
+`bold` is boldness and `social` is sociability. Bear defaults to `bold 8`
+and `social 2`. Rabbit defaults to `bold 2` and `social 8`. Override either
+trait with `--bear-bold`, `--bear-social`, `--rabbit-bold` or `--rabbit-social`,
+using an integer from `0` to `9`. The current test world uses the same initial
+age stage, trust and drives for both actors. Their movement and drives update
+independently during the run.
+
+`--narrate` shows the original state lines and Forest's action summaries.
+`--debug-decisions` also records the original model input and output tokens,
+inference time and the state before and after the action. In the window it
+shows phase labels and rings for each character's activity footprint. For a
+bounded run without a window, use `./fishsim --forest --headless --seconds 10 --narrate`.

@@ -17,9 +17,12 @@ goal_t advisor_rules(const tank_t *t, int fish_idx, bool request);
  * finishes (~tens of ms), never a full cadence later. */
 bool advisor_llm_init(const char *model_path, const char *tok_path);
 goal_t advisor_llm(const tank_t *t, int fish_idx, bool request);
+/* Reports delivery separately from the raw goal, including invalid results. */
+bool advisor_llm_poll(const tank_t *t, int fish_idx, bool request, goal_t *decision);
 void advisor_llm_debug(const tank_t *t, int fish_idx);
 extern bool advisor_llm_narrate;   /* stream "fish sees / decides" to stdout */
 extern bool advisor_llm_trace_decisions; /* desktop flag; set before starting the worker */
 void advisor_llm_trace_after_tick(const tank_t *t);
+void advisor_llm_trace_after_tick_with_actions(const tank_t *t, const goal_t actions[N_FISH_SLOTS]);
 
 #endif

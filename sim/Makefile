@@ -47,6 +47,7 @@ LDFLAGS := $(ARCH) $(SDL_LIBS) -lm
 
 APP_SRCS  := main.c selftest_link.c advisor_llm.c persist_port_sim.c net_port_sim.c ../common/tank.c ../common/update.c ../common/wifi_nets.c ../common/advanced.c ../common/shelf.c ../common/boot_show.c ../common/advisor.c ../common/render.c ../common/backgrounds.c ../common/icons.c ../common/icons4.c ../common/progression.c ../common/setup.c ../common/audio.c ../common/notice.c ../common/sounds.c ../common/battery.c ../common/passport.c ../common/link.c ../common/tank_link.c ../common/collection.c ../common/gift.c ../common/sdgift.c ../common/llm/q4_model.c ../common/llm/word_tok.c ../common/llm/advisor_core.c
 
+APP_SRCS  += forest.c forest_sprites.c
 APP_SRCS  += selftest_coll.c   # the visitor collection's pages (0.4)
 APP_SRCS  += ../common/vicons.c vicon_bench.c   # THE FISH CARD'S ICONS DRAWN IN CODE (0.4.4 item 8) and the big screens' 2x card; --vicon-bench, --selftest-vicons
 CFLAGS    += -DPT_SIM_SWITCHES   # (the sim alone: PT_CARD2X=0 turns the 2x card off, the control; PT_VICONS_REVEAL=1 lights every trait for pictures)
@@ -99,6 +100,13 @@ OBJS      := $(patsubst %.c,$(BUILD)/%.o,$(filter-out ../common/%,$(APP_SRCS))) 
 
 $(OUT): $(OBJS)
 	$(CC) -o $@ $(OBJS) $(LDFLAGS)
+
+FOREST_MANIFESTS := ../assets/forest/characters/bear/animations.json ../assets/forest/characters/rabbit/animations.json
+$(BUILD)/forest_sprites.o: CFLAGS += -I$(BUILD)
+$(BUILD)/forest_sprites.o: $(BUILD)/forest_animations.inc
+$(BUILD)/forest_animations.inc: ../tools/gen_forest_animations.py $(FOREST_MANIFESTS)
+	@mkdir -p $(dir $@)
+	python3 $< $@ $(FOREST_MANIFESTS)
 
 SELFTESTS := --selftest-jelly --selftest-jelly-shelf --selftest --selftest-hunger --selftest-shop --selftest-battery \
              --selftest-pop --selftest-card --selftest-fishmore --selftest-keeper --selftest-fry --selftest-sleep --selftest-tend --selftest-llm \

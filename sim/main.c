@@ -87,6 +87,7 @@
 #include <time.h>
 #include "tank.h"
 #include "advisor.h"
+#include "forest.h"
 #include "advisor_core.h"
 #ifdef TANK_P4
 #define SIM_SAVE_BYTES 3336   /* a save's length on this board: the big screens' carries the fish tail past 2560 (--selftest-ten) */
@@ -4585,6 +4586,21 @@ static void sim_present(void) {
     SDL_RenderClear(s_ren);                      /* the bars */
     SDL_RenderTexture(s_ren, s_tex, NULL, &dst);
     SDL_RenderPresent(s_ren);
+}
+
+static bool forest_open_window(void) {
+    if (!SDL_Init(SDL_INIT_VIDEO) ||
+        !SDL_CreateWindowAndRenderer("Pocket Forest", TANK_W, TANK_H,
+                                     SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIGH_PIXEL_DENSITY,
+                                     &s_win, &s_ren) ||
+        !(s_tex = SDL_CreateTexture(s_ren, SDL_PIXELFORMAT_RGB565, SDL_TEXTUREACCESS_STREAMING,
+                                   TANK_W, TANK_H))) {
+        fprintf(stderr, "Pocket Forest: SDL video failed: %s\n", SDL_GetError());
+        return false;
+    }
+    SDL_SetTextureScaleMode(s_tex, SDL_SCALEMODE_NEAREST);
+    SDL_SetRenderDrawColor(s_ren, 0, 0, 0, 255);
+    return true;
 }
 
 static void frame_cb(void) {
@@ -26303,6 +26319,13 @@ static void own_pumpkin_str(void) { tank.sd_unlocks |= SD_ITEM_PUMPKIN; tank_pum
 #include "str2_audit.inc"   /* (0.4.4 audit r2 STR: --selftest-str2-boot, NL-1 in main.c's own loading order at every GRAPHICS level (STR2-1 on HIGH: AUDIT044_FINDINGS=1); --str2-posts, --str2-edge, --str2-pair probes) */
 #include "sbg2.inc"   /* (0.4.4 audit r2 SBG: --sbg2-show <0|1|2>, the big screens' boot show x the night lights; 2 is the control) */
 int main(int argc, char **argv) {
+    for (int a = 1; a < argc; a++) {
+        if (strcmp(argv[a], "--forest") == 0) {
+            int status = forest_run(argc, argv, canvas_buf, forest_open_window, sim_present);
+            SDL_Quit();
+            return status;
+        }
+    }
     for (int a = 1; a < argc; a++)
         if (strcmp(argv[a], "--debug-decisions") == 0) advisor_llm_trace_decisions = true;
     { extern void render_debug_octo_cache(bool); render_debug_octo_cache(getenv("PT_OCTO_NOCACHE") == NULL); }
