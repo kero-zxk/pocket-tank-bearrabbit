@@ -1,0 +1,2932 @@
+[
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 874,
+      "sim_ms": 277033,
+      "actor": "Rabbit",
+      "kind": "dispatch",
+      "request_id": 91,
+      "uid": "149744e0",
+      "context": 6,
+      "perceived": {
+        "x": 335.896973,
+        "y": 268.484985,
+        "heading": 0.984256566,
+        "speed": 0,
+        "hunger": 4.40190601,
+        "energy": 4.50073385,
+        "stress": 0,
+        "curiosity": 9.75786495,
+        "bored": 10,
+        "eaten": 1,
+        "personal_goal": "explore",
+        "personal_goal_age_s": 62.3158875
+      },
+      "encoded": "zone 6 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 9 food mid 5 friend near 6 bubble mid 7 reef far 5 wall mid 1 last explore time day"
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 877,
+      "sim_ms": 277050,
+      "actor": "Rabbit",
+      "kind": "reply",
+      "request_id": 91,
+      "uid": "149744e0",
+      "requested_s": 277.033347782,
+      "delivered_s": 277.050014449,
+      "inference_ms": 30.685916,
+      "input": "zone 6 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 9 food mid 5 friend near 6 bubble mid 7 reef far 5 wall mid 1 last explore time day ->",
+      "input_tokens": [
+        1,
+        3,
+        37,
+        4,
+        35,
+        5,
+        35,
+        6,
+        31,
+        7,
+        40,
+        8,
+        33,
+        9,
+        39,
+        10,
+        13,
+        15,
+        36,
+        16,
+        40,
+        17,
+        24,
+        36,
+        18,
+        23,
+        37,
+        19,
+        24,
+        38,
+        20,
+        25,
+        36,
+        21,
+        24,
+        32,
+        27,
+        48,
+        28,
+        29,
+        53
+      ],
+      "raw_output": " seek_food urgency 5",
+      "output_tokens": [
+        44,
+        52,
+        36
+      ],
+      "goal": "seek_food",
+      "urgency": 5,
+      "confidence": 0.277995616,
+      "runner_up": "explore"
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 878,
+      "sim_ms": 277050,
+      "actor": "Rabbit",
+      "kind": "action",
+      "decision_id": 534,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 335.578369,
+          "y": 267.982483,
+          "heading": -2.13586354,
+          "speed": 35.7000008,
+          "hunger": 4.40209866,
+          "energy": 4.50038528,
+          "stress": 0,
+          "curiosity": 9.75919819,
+          "bored": 10,
+          "eaten": 1,
+          "personal_goal": "explore",
+          "personal_goal_age_s": 62.3325539
+        },
+        "phase": "walk",
+        "last_action": "explore",
+        "action_age_ms": 17,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 6 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 9 food mid 10 friend near 12 bubble mid 1 reef far 11 wall mid 7 last explore time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.585691631,
+        "memories": [
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "segment_id": 110,
+      "interaction_id": 0,
+      "request_id": 91,
+      "reply_status": "adopted",
+      "model_goal": "seek_food",
+      "previous_request": 83,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "none",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "fresh_valid_reply",
+      "action_request": 91,
+      "phase": "walk",
+      "after_tick": {
+        "x": 334.997406,
+        "y": 267.853973,
+        "heading": -2.92391968,
+        "speed": 35.7000008,
+        "hunger": 4.4022913,
+        "energy": 4.50003672,
+        "stress": 0,
+        "curiosity": 9.75878143,
+        "bored": 6.00250006,
+        "eaten": 1,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 0
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 881,
+      "sim_ms": 277350,
+      "actor": "Bear",
+      "kind": "invite",
+      "decision_id": 536,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 311.638702,
+          "y": 244.324768,
+          "heading": 0.783357799,
+          "speed": 0,
+          "hunger": 0.914110601,
+          "energy": 6.91507339,
+          "stress": 0,
+          "curiosity": 0.128035456,
+          "bored": 0.194999889,
+          "eaten": 5,
+          "personal_goal": "follow_friend",
+          "personal_goal_age_s": 3.36666417
+        },
+        "phase": "idle",
+        "last_action": "follow_friend",
+        "action_age_ms": 3384,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 6 hunger 0 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food near 4 friend near 12 bubble mid 8 reef far 6 wall mid 2 last follow_friend time day",
+        "was_playing_together": false,
+        "choice": "invite",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.0163166523,
+        "memories": [
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 7,
+            "sim_ms": 135633,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 3,
+            "sim_ms": 56666,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 12,
+      "selected": "invite",
+      "sample": {
+        "candidate": "invite",
+        "probability": 0.207805321,
+        "roll": 0.0949935913,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 883,
+      "sim_ms": 277350,
+      "actor": "Bear",
+      "kind": "invite",
+      "interaction_id": 12,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 25.2461739,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 311.638702,
+        "y": 244.324768,
+        "heading": 0.783357799,
+        "speed": 0,
+        "hunger": 0.914110601,
+        "energy": 6.91507339,
+        "stress": 0,
+        "curiosity": 0.128035456,
+        "bored": 0.194999889,
+        "eaten": 5,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 3.36666417
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 884,
+      "sim_ms": 277800,
+      "actor": "Rabbit",
+      "kind": "respond",
+      "decision_id": 538,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 309.435028,
+          "y": 262.200104,
+          "heading": -2.92392111,
+          "speed": 35.7000008,
+          "hunger": 4.41076756,
+          "energy": 4.48469973,
+          "stress": 0,
+          "curiosity": 9.74044418,
+          "bored": 6.11250257,
+          "eaten": 1,
+          "personal_goal": "seek_food",
+          "personal_goal_age_s": 0.73333329
+        },
+        "phase": "walk",
+        "last_action": "seek_food",
+        "action_age_ms": 750,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 6 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 6 food near 12 friend near 3 bubble mid 3 reef far 1 wall mid 9 last seek_food time day",
+        "was_playing_together": false,
+        "choice": "respond",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.579441667,
+        "memories": [
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 12,
+      "selected": "accept",
+      "sample": {
+        "candidate": "decline",
+        "probability": 0.0844444409,
+        "roll": 0.205819607,
+        "passed": false
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 885,
+      "sim_ms": 277800,
+      "actor": "Rabbit",
+      "kind": "accept",
+      "interaction_id": 12,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 18.0106583,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 309.435028,
+        "y": 262.200104,
+        "heading": -2.92392111,
+        "speed": 35.7000008,
+        "hunger": 4.41076756,
+        "energy": 4.48469973,
+        "stress": 0,
+        "curiosity": 9.74044418,
+        "bored": 6.11250257,
+        "eaten": 1,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 0.73333329
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "outcomes",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 889,
+      "sim_ms": 277800,
+      "actor": "Rabbit",
+      "kind": "outcome",
+      "segment_id": 110,
+      "start_ms": 277050,
+      "duration_ms": 750,
+      "action": "seek_food",
+      "status": "superseded",
+      "completed": null,
+      "food_consumed": 0,
+      "after": {
+        "x": 309.435028,
+        "y": 262.200104,
+        "heading": -2.92392111,
+        "speed": 35.7000008,
+        "hunger": 4.41076756,
+        "energy": 4.48469973,
+        "stress": 0,
+        "curiosity": 9.74044418,
+        "bored": 6.11250257,
+        "eaten": 1,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 0.74999994
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 898,
+      "sim_ms": 280800,
+      "actor": "Rabbit",
+      "kind": "exit",
+      "decision_id": 547,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 309.435028,
+          "y": 262.200104,
+          "heading": -2.92392111,
+          "speed": 0,
+          "hunger": 4.44544315,
+          "energy": 4.44873667,
+          "stress": 0,
+          "curiosity": 9.66542816,
+          "bored": 6.56251287,
+          "eaten": 1,
+          "personal_goal": "seek_food",
+          "personal_goal_age_s": 3.73333049
+        },
+        "phase": "play",
+        "last_action": "play_together",
+        "action_age_ms": 3000,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 6 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 6 food near 12 friend near 3 bubble mid 3 reef far 1 wall mid 9 last seek_food time day",
+        "was_playing_together": true,
+        "choice": "exit",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.554441631,
+        "memories": [
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 12,
+      "selected": "leave",
+      "sample": {
+        "candidate": "leave",
+        "probability": 0.0315625332,
+        "roll": 0.0209034681,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 899,
+      "sim_ms": 280800,
+      "actor": "Bear",
+      "kind": "begin",
+      "cue": "none",
+      "peer_expectation": -0.998058319,
+      "memory": {
+        "event_id": 12,
+        "sim_ms": 280800,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 66,
+          "hunger": 0,
+          "fatigue": 0,
+          "social": 34,
+          "guess": "unknown",
+          "eat_level": 0,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 900,
+      "sim_ms": 280800,
+      "actor": "Rabbit",
+      "kind": "leave",
+      "interaction_id": 12,
+      "target": "Bear",
+      "reason": "wants_alone",
+      "distance": 18.0106583,
+      "together_ms": 3000,
+      "actor_state": {
+        "x": 309.435028,
+        "y": 262.200104,
+        "heading": -2.92392111,
+        "speed": 0,
+        "hunger": 4.44544315,
+        "energy": 4.44873667,
+        "stress": 0,
+        "curiosity": 9.66542816,
+        "bored": 6.56251287,
+        "eaten": 1,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 3.73333049
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 903,
+      "sim_ms": 280800,
+      "actor": "Rabbit",
+      "kind": "memory",
+      "cue": "none",
+      "peer_expectation": -0.554441631,
+      "memory": {
+        "event_id": 12,
+        "sim_ms": 280800,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "interrupted",
+        "peer_left": false,
+        "belief": null
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 916,
+      "sim_ms": 281916,
+      "actor": "Rabbit",
+      "kind": "action",
+      "decision_id": 555,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 270.510498,
+          "y": 253.590958,
+          "heading": -2.92391944,
+          "speed": 35.7000008,
+          "hunger": 4.45835018,
+          "energy": 4.42538261,
+          "stress": 0,
+          "curiosity": 9.63750553,
+          "bored": 6.73001671,
+          "eaten": 1,
+          "personal_goal": "seek_food",
+          "personal_goal_age_s": 4.8666749
+        },
+        "phase": "walk",
+        "last_action": "seek_food",
+        "action_age_ms": 1116,
+        "alone": true,
+        "recovering_energy": false,
+        "perception_v4": "zone 5 hunger 4 energy 4 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 6 food near 12 friend near 4 bubble mid 4 reef mid 1 wall mid 9 last seek_food time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.539725006,
+        "memories": [
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "segment_id": 114,
+      "interaction_id": 12,
+      "request_id": 0,
+      "reply_status": "none",
+      "model_goal": "none",
+      "previous_request": 91,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "solitude",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "continue_goal",
+      "action_request": 91,
+      "phase": "eat",
+      "after_tick": {
+        "x": 269.929535,
+        "y": 253.462463,
+        "heading": -2.9239192,
+        "speed": 35.7000008,
+        "hunger": 0.158542588,
+        "energy": 5.42503405,
+        "stress": 0,
+        "curiosity": 9.63708878,
+        "bored": 6.72501659,
+        "eaten": 2,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 4.8666749
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 918,
+      "sim_ms": 282166,
+      "actor": "Bear",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -0.672259331,
+      "memory": {
+        "event_id": 12,
+        "sim_ms": 280800,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 45,
+          "hunger": 32,
+          "fatigue": 0,
+          "social": 23,
+          "guess": "unknown",
+          "eat_level": 1,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 919,
+      "sim_ms": 282516,
+      "actor": "Bear",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -0.325281024,
+      "memory": {
+        "event_id": 12,
+        "sim_ms": 280800,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 22,
+          "hunger": 67,
+          "fatigue": 0,
+          "social": 11,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "outcomes",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 924,
+      "sim_ms": 282766,
+      "actor": "Rabbit",
+      "kind": "outcome",
+      "segment_id": 114,
+      "start_ms": 280800,
+      "duration_ms": 1966,
+      "action": "seek_food",
+      "status": "consumed",
+      "completed": true,
+      "food_consumed": 1,
+      "after": {
+        "x": 269.570374,
+        "y": 252.988098,
+        "heading": -2.21887279,
+        "speed": 35.7000008,
+        "hunger": 0.168172464,
+        "energy": 5.41489553,
+        "stress": 0,
+        "curiosity": 9.61625099,
+        "bored": 6.48251104,
+        "eaten": 2,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 5.71668625
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 939,
+      "sim_ms": 292800,
+      "actor": "Bear",
+      "kind": "expired",
+      "cue": "none",
+      "peer_expectation": -0.296999991,
+      "memory": {
+        "event_id": 12,
+        "sim_ms": 280800,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 22,
+          "hunger": 67,
+          "fatigue": 0,
+          "social": 11,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 946,
+      "sim_ms": 293400,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "decision_id": 569,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 273.068207,
+          "y": 107.262466,
+          "heading": 0.524866164,
+          "speed": 32.2999992,
+          "hunger": 0.2910465,
+          "energy": 5.20959854,
+          "stress": 0,
+          "curiosity": 9.35036087,
+          "bored": 0.0849999934,
+          "eaten": 2,
+          "personal_goal": "visit_bubbles",
+          "personal_goal_age_s": 0.550000131
+        },
+        "phase": "walk",
+        "last_action": "visit_bubbles",
+        "action_age_ms": 567,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 2 hunger 0 energy 5 stress 0 curiosity 9 bold 2 social 8 stage adult trust 5 bored 0 food mid 5 friend near 1 bubble near 12 reef mid 5 wall mid 8 last visit_bubbles time day",
+        "was_playing_together": false,
+        "choice": "invite",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.348325014,
+        "memories": [
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 13,
+      "selected": "invite",
+      "sample": {
+        "candidate": "invite",
+        "probability": 0.171967313,
+        "roll": 0.168010592,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 947,
+      "sim_ms": 293400,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "interaction_id": 13,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 55.8015022,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 273.068207,
+        "y": 107.262466,
+        "heading": 0.524866164,
+        "speed": 32.2999992,
+        "hunger": 0.2910465,
+        "energy": 5.20959854,
+        "stress": 0,
+        "curiosity": 9.35036087,
+        "bored": 0.0849999934,
+        "eaten": 2,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 0.550000131
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 948,
+      "sim_ms": 293850,
+      "actor": "Bear",
+      "kind": "respond",
+      "decision_id": 570,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 312.040009,
+          "y": 147.199997,
+          "heading": -1.56177413,
+          "speed": 0,
+          "hunger": 1.18177366,
+          "energy": 6.69286394,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 1.95502102,
+          "eaten": 5,
+          "personal_goal": "visit_bubbles",
+          "personal_goal_age_s": 13.0166397
+        },
+        "phase": "idle",
+        "last_action": "visit_bubbles",
+        "action_age_ms": 13034,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 3 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 1 food mid 8 friend near 11 bubble near 3 reef mid 9 wall mid 3 last visit_bubbles time day",
+        "was_playing_together": false,
+        "choice": "respond",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.294112504,
+        "memories": [
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 22,
+              "hunger": 67,
+              "fatigue": 0,
+              "social": 11,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 7,
+            "sim_ms": 135633,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 3,
+            "sim_ms": 56666,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 13,
+      "selected": "accept",
+      "sample": {
+        "candidate": "decline",
+        "probability": 0.231111109,
+        "roll": 0.426804483,
+        "passed": false
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 949,
+      "sim_ms": 293850,
+      "actor": "Bear",
+      "kind": "accept",
+      "interaction_id": 13,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 41.9866028,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -1.56177413,
+        "speed": 0,
+        "hunger": 1.18177366,
+        "energy": 6.69286394,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 1.95502102,
+        "eaten": 5,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 13.0166397
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 960,
+      "sim_ms": 297550,
+      "actor": "Bear",
+      "kind": "exit",
+      "decision_id": 579,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 312.040009,
+          "y": 147.199997,
+          "heading": -1.56177413,
+          "speed": 0,
+          "hunger": 1.24179506,
+          "energy": 6.6485095,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 2.51003361,
+          "eaten": 5,
+          "personal_goal": "visit_bubbles",
+          "personal_goal_age_s": 16.7165833
+        },
+        "phase": "play",
+        "last_action": "play_together",
+        "action_age_ms": 3700,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 3 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 2 food mid 8 friend near 11 bubble near 3 reef mid 9 wall mid 3 last visit_bubbles time day",
+        "was_playing_together": true,
+        "choice": "exit",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.283937514,
+        "memories": [
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 22,
+              "hunger": 67,
+              "fatigue": 0,
+              "social": 11,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 7,
+            "sim_ms": 135633,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 3,
+            "sim_ms": 56666,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 13,
+      "selected": "leave",
+      "sample": {
+        "candidate": "leave",
+        "probability": 0.142139539,
+        "roll": 0.103232145,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 962,
+      "sim_ms": 297550,
+      "actor": "Rabbit",
+      "kind": "begin",
+      "cue": "none",
+      "peer_expectation": -1.27915835,
+      "memory": {
+        "event_id": 13,
+        "sim_ms": 297550,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 48,
+          "hunger": 0,
+          "fatigue": 0,
+          "social": 52,
+          "guess": "social",
+          "eat_level": 0,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 963,
+      "sim_ms": 297550,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 13,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 41.9866028,
+      "together_ms": 3700,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -1.56177413,
+        "speed": 0,
+        "hunger": 1.24179506,
+        "energy": 6.6485095,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 2.51003361,
+        "eaten": 5,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 16.7165833
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 966,
+      "sim_ms": 297550,
+      "actor": "Bear",
+      "kind": "memory",
+      "cue": "none",
+      "peer_expectation": -0.283937514,
+      "memory": {
+        "event_id": 13,
+        "sim_ms": 297550,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": false,
+        "belief": null
+      }
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 967,
+      "sim_ms": 297550,
+      "actor": "Bear",
+      "kind": "dispatch",
+      "request_id": 100,
+      "uid": "a2ac0af7",
+      "context": 13,
+      "perceived": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -1.56177413,
+        "speed": 0,
+        "hunger": 1.24179506,
+        "energy": 6.6485095,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 2.51003361,
+        "eaten": 5,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 16.7332497
+      },
+      "encoded": "zone 3 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 2 food mid 8 friend near 11 bubble near 3 reef mid 9 wall mid 3 last visit_bubbles time day"
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 970,
+      "sim_ms": 297566,
+      "actor": "Bear",
+      "kind": "reply",
+      "request_id": 100,
+      "uid": "a2ac0af7",
+      "requested_s": 297.550015518,
+      "delivered_s": 297.566682186,
+      "inference_ms": 30.193875,
+      "input": "zone 3 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 2 food mid 8 friend near 11 bubble near 3 reef mid 9 wall mid 3 last visit_bubbles time day ->",
+      "input_tokens": [
+        1,
+        3,
+        34,
+        4,
+        32,
+        5,
+        37,
+        6,
+        31,
+        7,
+        31,
+        8,
+        39,
+        9,
+        33,
+        10,
+        13,
+        15,
+        36,
+        16,
+        33,
+        17,
+        24,
+        39,
+        18,
+        23,
+        42,
+        19,
+        23,
+        34,
+        20,
+        24,
+        40,
+        21,
+        24,
+        34,
+        27,
+        46,
+        28,
+        29,
+        53
+      ],
+      "raw_output": " seek_food urgency 6",
+      "output_tokens": [
+        44,
+        52,
+        37
+      ],
+      "goal": "seek_food",
+      "urgency": 6,
+      "confidence": 0.731252551,
+      "runner_up": "visit_bubbles"
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 972,
+      "sim_ms": 297566,
+      "actor": "Bear",
+      "kind": "action",
+      "decision_id": 583,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 312.040009,
+          "y": 147.199997,
+          "heading": -1.56177413,
+          "speed": 0,
+          "hunger": 1.24206543,
+          "energy": 6.64830971,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 2.51253366,
+          "eaten": 5,
+          "personal_goal": "visit_bubbles",
+          "personal_goal_age_s": 16.7499161
+        },
+        "phase": "idle",
+        "last_action": "visit_bubbles",
+        "action_age_ms": 16,
+        "alone": true,
+        "recovering_energy": false,
+        "perception_v4": "zone 3 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 2 food mid 8 friend near 11 bubble near 3 reef mid 9 wall mid 3 last visit_bubbles time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.283893496,
+        "memories": [
+          {
+            "event_id": 13,
+            "sim_ms": 297550,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 22,
+              "hunger": 67,
+              "fatigue": 0,
+              "social": 11,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 7,
+            "sim_ms": 135633,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 3,
+            "sim_ms": 56666,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "segment_id": 123,
+      "interaction_id": 13,
+      "request_id": 100,
+      "reply_status": "adopted",
+      "model_goal": "seek_food",
+      "previous_request": 93,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "solitude",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "fresh_valid_reply",
+      "action_request": 100,
+      "phase": "walk",
+      "after_tick": {
+        "x": 311.50943,
+        "y": 147.52713,
+        "heading": 2.58908343,
+        "speed": 37.4000015,
+        "hunger": 1.2423358,
+        "energy": 6.64795399,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.00250000018,
+        "eaten": 5,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 0
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 983,
+      "sim_ms": 299783,
+      "actor": "Bear",
+      "kind": "action",
+      "decision_id": 589,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 241.472626,
+          "y": 190.709229,
+          "heading": 2.58908343,
+          "speed": 37.4000015,
+          "hunger": 1.2780242,
+          "energy": 6.60099888,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 0.0500000082,
+          "eaten": 5,
+          "personal_goal": "seek_food",
+          "personal_goal_age_s": 2.21666527
+        },
+        "phase": "walk",
+        "last_action": "seek_food",
+        "action_age_ms": 2217,
+        "alone": true,
+        "recovering_energy": false,
+        "perception_v4": "zone 5 hunger 1 energy 6 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food near 12 friend mid 3 bubble mid 6 reef mid 2 wall mid 10 last seek_food time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 11,
+          "peer_trust": null
+        },
+        "peer_expectation": -0.277796745,
+        "memories": [
+          {
+            "event_id": 13,
+            "sim_ms": 297550,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 12,
+            "sim_ms": 280800,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 22,
+              "hunger": 67,
+              "fatigue": 0,
+              "social": 11,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 11,
+            "sim_ms": 208166,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 10,
+            "sim_ms": 180433,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 9,
+            "sim_ms": 161266,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 8,
+            "sim_ms": 145050,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 7,
+            "sim_ms": 135633,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 6,
+            "sim_ms": 116866,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 5,
+            "sim_ms": 108466,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 60,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 40,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 4,
+            "sim_ms": 94016,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 3,
+            "sim_ms": 56666,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "unanswered",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 2,
+            "sim_ms": 28766,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 1,
+            "sim_ms": 10600,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "segment_id": 123,
+      "interaction_id": 13,
+      "request_id": 0,
+      "reply_status": "none",
+      "model_goal": "none",
+      "previous_request": 100,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "solitude",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "continue_goal",
+      "action_request": 100,
+      "phase": "eat",
+      "after_tick": {
+        "x": 240.942032,
+        "y": 191.036362,
+        "heading": 2.58908343,
+        "speed": 37.4000015,
+        "hunger": 0.000270370365,
+        "energy": 7.60064316,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.0450000092,
+        "eaten": 6,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 2.21666527
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 988,
+      "sim_ms": 300033,
+      "actor": "Rabbit",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -0.96246314,
+      "memory": {
+        "event_id": 13,
+        "sim_ms": 297550,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 36,
+          "hunger": 26,
+          "fatigue": 0,
+          "social": 38,
+          "guess": "unknown",
+          "eat_level": 1,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 991,
+      "sim_ms": 300383,
+      "actor": "Rabbit",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -0.612734437,
+      "memory": {
+        "event_id": 13,
+        "sim_ms": 297550,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 19,
+          "hunger": 61,
+          "fatigue": 0,
+          "social": 20,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "outcomes",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 996,
+      "sim_ms": 300633,
+      "actor": "Bear",
+      "kind": "outcome",
+      "segment_id": 123,
+      "start_ms": 297566,
+      "duration_ms": 3067,
+      "action": "seek_food",
+      "status": "consumed",
+      "completed": true,
+      "food_consumed": 1,
+      "after": {
+        "x": 241.089523,
+        "y": 191.641998,
+        "heading": 1.33191466,
+        "speed": 37.4000015,
+        "hunger": 0.0137888892,
+        "energy": 7.59049749,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.00250000018,
+        "eaten": 6,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 3.06666446
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 1027,
+      "sim_ms": 308583,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "interaction_id": 14,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 29.8178005,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 341.857758,
+        "y": 147.144867,
+        "heading": 0.293791264,
+        "speed": 0,
+        "hunger": 0.466489255,
+        "energy": 4.96847963,
+        "stress": 0,
+        "curiosity": 9.22969532,
+        "bored": 2.36253023,
+        "eaten": 2,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 15.7332649
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 1029,
+      "sim_ms": 309033,
+      "actor": "Rabbit",
+      "kind": "closed",
+      "cue": "none",
+      "peer_expectation": -0.512121916,
+      "memory": {
+        "event_id": 13,
+        "sim_ms": 297550,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 19,
+          "hunger": 61,
+          "fatigue": 0,
+          "social": 20,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 1030,
+      "sim_ms": 309033,
+      "actor": "Bear",
+      "kind": "accept",
+      "interaction_id": 14,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 29.8178005,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -0.559572697,
+        "speed": 0,
+        "hunger": 0.150054365,
+        "energy": 7.46881437,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 1.26250517,
+        "eaten": 6,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 8.38337708
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820781-288337000-13972",
+      "seq": 1042,
+      "sim_ms": 312033,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 14,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 29.8178005,
+      "together_ms": 3000,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -0.559572697,
+        "speed": 0,
+        "hunger": 0.198720366,
+        "energy": 7.43285131,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 1.71251547,
+        "eaten": 6,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 11.3833313
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  }
+]

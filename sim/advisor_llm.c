@@ -13,7 +13,7 @@
  *
  * Encoding + inference live in common/llm/advisor_core.c — the exact engine,
  * model file and state line that ship on the device. */
-#include "advisor.h"
+#include "advisor_llm_sim.h"
 #include "advisor_core.h"
 #include <SDL3/SDL_timer.h>
 #include <inttypes.h>
@@ -62,10 +62,20 @@ typedef struct {
 
 /* Request and response metadata travel under the same lock as their slots.
  * Delivered traces belong to the main thread and are read after tank_tick. */
-static uint64_t g_trace_id;
+static uint64_t g_request_id;
+static advisor_llm_reply_t g_request_metadata, g_response_metadata;
+static bool g_capture_request, g_captured_response;
 static decision_request_t g_req_trace;
 static decision_trace_t g_resp_trace;
 static delivered_trace_t g_delivered[N_FISH_SLOTS];
+
+static pthread_cond_t trial_ready = PTHREAD_COND_INITIALIZER;
+
+void advisor_llm_wait_for_trial(void) {
+    pthread_mutex_lock(&g_mx);
+    while (g_req_fish >= 0 || g_busy) pthread_cond_wait(&trial_ready, &g_mx);
+    pthread_mutex_unlock(&g_mx);
+}
 
 static void *worker(void *arg) {
     (void)arg;
@@ -73,16 +83,18 @@ static void *worker(void *arg) {
         pthread_mutex_lock(&g_mx);
         while (g_req_fish < 0) pthread_cond_wait(&g_cv, &g_mx);
         int fish = g_req_fish; uint8_t gen = g_req_gen;
+        advisor_llm_reply_t metadata = g_request_metadata;
         char state[ADVISOR_PROMPT_BYTES];
         strcpy(state, g_req_state);
         decision_trace_t trace;
-        if (advisor_llm_trace_decisions) trace.request = g_req_trace;
+        bool capture = g_capture_request;
+        if (capture) trace.request = g_req_trace;
         g_req_fish = -1;
         g_busy = true;
         pthread_mutex_unlock(&g_mx);
 
         goal_t g;
-        if (advisor_llm_trace_decisions) {
+        if (capture) {
             uint64_t started = SDL_GetTicksNS();
             g = advisor_core_infer_traced(state, NULL, &trace.model);
             trace.inference_ms = (double)(SDL_GetTicksNS() - started) / 1000000.0;
@@ -93,8 +105,11 @@ static void *worker(void *arg) {
         pthread_mutex_lock(&g_mx);
         g_resp_goal = g;
         g_resp_fish = fish; g_resp_gen = gen;
-        if (advisor_llm_trace_decisions) g_resp_trace = trace;
+        g_response_metadata = metadata;
+        g_captured_response = capture;
+        if (capture) g_resp_trace = trace;
         g_busy = false;
+        pthread_cond_signal(&trial_ready);
         pthread_mutex_unlock(&g_mx);
     }
     return NULL;
@@ -167,6 +182,12 @@ goal_t advisor_llm(const tank_t *t, int fish_idx, bool request) {
 }
 
 bool advisor_llm_poll(const tank_t *t, int fish_idx, bool request, goal_t *decision) {
+    return advisor_llm_poll_context(t, fish_idx, request, 0, decision, NULL, NULL, NULL);
+}
+
+bool advisor_llm_poll_context(const tank_t *t, int fish_idx, bool request, uint32_t context,
+                              goal_t *decision, advisor_llm_reply_t *reply, advisor_llm_observation_t *observation,
+                              advisor_llm_capture_t *capture) {
     const fish_t *f = &t->fish[fish_idx];
     if (!g_loaded) return false;
     bool delivered = false;
@@ -178,6 +199,17 @@ bool advisor_llm_poll(const tank_t *t, int fish_idx, bool request, goal_t *decis
     if (g_resp_fish == fish_idx) {            /* finished decision: deliver on any poll */
         delivered = true;
         *decision = g_resp_goal;
+        if (reply) *reply = g_response_metadata;
+        if (capture && g_captured_response) capture->delivered = g_resp_trace.model;
+        if (observation && g_captured_response) {
+            *observation = (advisor_llm_observation_t){
+                .request_id = g_resp_trace.request.id, .uid = g_resp_trace.request.fish.uid,
+                .requested_at = g_resp_trace.request.clock, .delivered_at = t->clock,
+                .inference_ms = g_resp_trace.inference_ms,
+            };
+            strcpy(observation->input, g_resp_trace.model.prompt);
+            strcpy(observation->output, g_resp_trace.model.output_text);
+        }
         if (advisor_llm_trace_decisions)
             g_delivered[fish_idx] = (delivered_trace_t){g_resp_trace, *f, g_resp_goal};
         g_resp_fish = -1;
@@ -191,12 +223,18 @@ bool advisor_llm_poll(const tank_t *t, int fish_idx, bool request, goal_t *decis
         }
     }
     if (request) g_pending[fish_idx] = true;
-    if (!g_busy && g_req_fish < 0 && g_pending[fish_idx] && pick_next(t) == fish_idx) {
+    if (!g_busy && g_req_fish < 0 && (!reply || g_resp_fish < 0) && g_pending[fish_idx] && pick_next(t) == fish_idx) {
         g_pending[fish_idx] = false;
         g_next = (fish_idx + 1) % N_FISH_SLOTS;
         advisor_core_encode(t, fish_idx, g_req_state, sizeof g_req_state);   /* fresh state */
-        if (advisor_llm_trace_decisions)
-            g_req_trace = (decision_request_t){++g_trace_id, t->clock, *f};
+        g_request_metadata = (advisor_llm_reply_t){++g_request_id, context};
+        if (capture) {
+            capture->dispatched = g_request_metadata.request_id;
+            strcpy(capture->encoded, g_req_state);
+        }
+        g_capture_request = advisor_llm_trace_decisions || observation || capture;
+        if (g_capture_request)
+            g_req_trace = (decision_request_t){g_request_metadata.request_id, t->clock, *f};
         if (advisor_llm_narrate)
             printf("\033[0;36m%s sees:\033[0m %s\n", t->fish[fish_idx].name, g_req_state);
         g_req_fish = fish_idx; g_req_gen = g_gen;

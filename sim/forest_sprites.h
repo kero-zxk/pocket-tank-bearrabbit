@@ -15,13 +15,14 @@ typedef struct {
     SDL_Surface *trees;
     SDL_Surface *props[FOREST_PROP_COUNT];
     phase_t phase[ACTOR_COUNT];
+    bool joint_play[ACTOR_COUNT];
     uint64_t started_ms[ACTOR_COUNT];
 } forest_sprites_t;
 
 bool forest_sprites_open(forest_sprites_t *sprites, uint16_t *pixels);
 void forest_sprites_close(forest_sprites_t *sprites);
 void forest_sprite_size(int actor, int *width, int *height);
-bool forest_sprite_draw(forest_sprites_t *sprites, int actor, phase_t phase, int x, int y, uint64_t now_ms);
+bool forest_sprite_draw(forest_sprites_t *sprites, int actor, phase_t phase, bool joint_play, int x, int y, uint64_t now_ms);
 bool forest_food_draw(forest_sprites_t *sprites, forest_food_sprite_t food, int x, int y);
 bool forest_trees_draw(forest_sprites_t *sprites);
 bool forest_prop_draw(forest_sprites_t *sprites, forest_prop_t prop, int x, int y);

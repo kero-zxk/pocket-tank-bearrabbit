@@ -4588,7 +4588,7 @@ static void sim_present(void) {
     SDL_RenderPresent(s_ren);
 }
 
-static bool forest_open_window(void) {
+static SDL_Window *forest_open_window(void) {
     if (!SDL_Init(SDL_INIT_VIDEO) ||
         !SDL_CreateWindowAndRenderer("Pocket Forest", TANK_W, TANK_H,
                                      SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIGH_PIXEL_DENSITY,
@@ -4596,11 +4596,11 @@ static bool forest_open_window(void) {
         !(s_tex = SDL_CreateTexture(s_ren, SDL_PIXELFORMAT_RGB565, SDL_TEXTUREACCESS_STREAMING,
                                    TANK_W, TANK_H))) {
         fprintf(stderr, "Pocket Forest: SDL video failed: %s\n", SDL_GetError());
-        return false;
+        return NULL;
     }
     SDL_SetTextureScaleMode(s_tex, SDL_SCALEMODE_NEAREST);
     SDL_SetRenderDrawColor(s_ren, 0, 0, 0, 255);
-    return true;
+    return s_win;
 }
 
 static void frame_cb(void) {

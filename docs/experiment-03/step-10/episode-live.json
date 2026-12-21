@@ -1,0 +1,5530 @@
+[
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14683,
+      "sim_ms": 3499202,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "interaction_id": 197,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 30.1007442,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 342.040009,
+        "y": 147.199997,
+        "heading": 0.10018032,
+        "speed": 0,
+        "hunger": 4.36430883,
+        "energy": 5.56489706,
+        "stress": 0,
+        "curiosity": 1.20664287,
+        "bored": 2.69717789,
+        "eaten": 12,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 13.5281601
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14686,
+      "sim_ms": 3499658,
+      "actor": "Bear",
+      "kind": "decline",
+      "interaction_id": 197,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 30.1007442,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 311.93927,
+        "y": 147.181656,
+        "heading": 0.180160373,
+        "speed": 0,
+        "hunger": 2.83575892,
+        "energy": 4.4795742,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 2.64053822,
+        "eaten": 43,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 17.5859985
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14722,
+      "sim_ms": 3507715,
+      "actor": "Bear",
+      "kind": "invite",
+      "interaction_id": 198,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 30.1007442,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 311.93927,
+        "y": 147.181656,
+        "heading": 0.180160373,
+        "speed": 0,
+        "hunger": 2.96645808,
+        "energy": 4.3828907,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 3.8490634,
+        "eaten": 43,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 25.6428356
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14725,
+      "sim_ms": 3508171,
+      "actor": "Rabbit",
+      "kind": "accept",
+      "interaction_id": 198,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 30.1007442,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 342.040009,
+        "y": 147.199997,
+        "heading": 0.10018032,
+        "speed": 0,
+        "hunger": 4.46795368,
+        "energy": 5.4572649,
+        "stress": 0,
+        "curiosity": 0.982413113,
+        "bored": 4.04255772,
+        "eaten": 12,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 3.51572943
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14737,
+      "sim_ms": 3511183,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 198,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 30.1007442,
+      "together_ms": 3012,
+      "actor_state": {
+        "x": 311.93927,
+        "y": 147.181656,
+        "heading": 0.180160373,
+        "speed": 0,
+        "hunger": 3.02272296,
+        "energy": 4.34127188,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 4.36932087,
+        "eaten": 43,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 29.1112366
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14802,
+      "sim_ms": 3526910,
+      "actor": "Bear",
+      "kind": "invite",
+      "interaction_id": 199,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 34.1095428,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 311.036987,
+        "y": 161.422287,
+        "heading": -0.430093199,
+        "speed": 0,
+        "hunger": 0.0522631444,
+        "energy": 5.07617378,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.349129587,
+        "eaten": 44,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 2.30993867
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14804,
+      "sim_ms": 3527366,
+      "actor": "Rabbit",
+      "kind": "accept",
+      "interaction_id": 199,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 34.1095428,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 342.040009,
+        "y": 147.199997,
+        "heading": 0.10018032,
+        "speed": 0,
+        "hunger": 4.68975687,
+        "energy": 5.22692299,
+        "stress": 0,
+        "curiosity": 0.502534389,
+        "bored": 6.92182398,
+        "eaten": 12,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 16.042284
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14823,
+      "sim_ms": 3531830,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 199,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 34.1095428,
+      "together_ms": 4464,
+      "actor_state": {
+        "x": 311.036987,
+        "y": 161.422287,
+        "heading": -0.430093199,
+        "speed": 0,
+        "hunger": 0.132065117,
+        "energy": 5.01714039,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 1.08702397,
+        "eaten": 44,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 7.22923422
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14909,
+      "sim_ms": 3548467,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "interaction_id": 200,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 34.0781059,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 283.917297,
+        "y": 166.446564,
+        "heading": -0.600163281,
+        "speed": 0,
+        "hunger": 0.633590639,
+        "energy": 5.92930269,
+        "stress": 0,
+        "curiosity": 0.18084842,
+        "bored": 0.669936776,
+        "eaten": 13,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 4.37838745
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14911,
+      "sim_ms": 3548919,
+      "actor": "Bear",
+      "kind": "accept",
+      "interaction_id": 200,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 34.0781059,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -1.36647677,
+        "speed": 0,
+        "hunger": 0.409297228,
+        "energy": 4.80756235,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 2.55284905,
+        "eaten": 44,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 17.0013809
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14923,
+      "sim_ms": 3551934,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 200,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 34.0781059,
+      "together_ms": 3015,
+      "actor_state": {
+        "x": 312.040009,
+        "y": 147.199997,
+        "heading": -1.36647677,
+        "speed": 0,
+        "hunger": 0.458208442,
+        "energy": 4.77137995,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 3.00510979,
+        "eaten": 44,
+        "personal_goal": "visit_bubbles",
+        "personal_goal_age_s": 20.016449
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14983,
+      "sim_ms": 3583438,
+      "actor": "Bear",
+      "kind": "invite",
+      "interaction_id": 201,
+      "target": "Rabbit",
+      "reason": "none",
+      "distance": 55.7122078,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 119.541344,
+        "y": 136.168106,
+        "heading": -3.08433795,
+        "speed": 0,
+        "hunger": 0.969263673,
+        "energy": 4.3451314,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 3.46017957,
+        "eaten": 44,
+        "personal_goal": "inspect_reef",
+        "personal_goal_age_s": 28.1081924
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14990,
+      "sim_ms": 3583894,
+      "actor": "Rabbit",
+      "kind": "accept",
+      "interaction_id": 201,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 36.4629021,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 159.704224,
+        "y": 138.270248,
+        "heading": -3.13985181,
+        "speed": 34,
+        "hunger": 1.04295993,
+        "energy": 5.42374754,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 2.81838965,
+        "eaten": 13,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 5.3517127
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14997,
+      "sim_ms": 3585726,
+      "actor": "Bear",
+      "kind": "dispatch",
+      "request_id": 1220,
+      "uid": "a2ac0af7",
+      "context": 267,
+      "perceived": {
+        "x": 123.241379,
+        "y": 138.206711,
+        "heading": 0.503587961,
+        "speed": 0,
+        "hunger": 1.00638378,
+        "energy": 4.31661558,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.293506384,
+        "eaten": 44,
+        "personal_goal": "explore",
+        "personal_goal_age_s": 1.95664334
+      },
+      "encoded": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day"
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14998,
+      "sim_ms": 3585796,
+      "actor": "Bear",
+      "kind": "reply",
+      "request_id": 1220,
+      "uid": "a2ac0af7",
+      "requested_s": 3585.72672079,
+      "delivered_s": 3585.79673517,
+      "inference_ms": 58.914583,
+      "input": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day ->",
+      "input_tokens": [
+        1,
+        3,
+        32,
+        4,
+        32,
+        5,
+        35,
+        6,
+        31,
+        7,
+        31,
+        8,
+        39,
+        9,
+        33,
+        10,
+        13,
+        15,
+        36,
+        16,
+        31,
+        17,
+        24,
+        42,
+        18,
+        23,
+        42,
+        19,
+        25,
+        42,
+        20,
+        23,
+        42,
+        21,
+        24,
+        36,
+        27,
+        48,
+        28,
+        29,
+        53
+      ],
+      "raw_output": " seek_food urgency 4",
+      "output_tokens": [
+        44,
+        52,
+        35
+      ],
+      "goal": "seek_food",
+      "urgency": 4,
+      "confidence": 0.570753694,
+      "runner_up": "inspect_reef"
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 14999,
+      "sim_ms": 3585796,
+      "actor": "Bear",
+      "kind": "action",
+      "decision_id": 9690,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 123.241379,
+          "y": 138.206711,
+          "heading": 0.503587961,
+          "speed": 0,
+          "hunger": 1.00751817,
+          "energy": 4.31577635,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 0.303995878,
+          "eaten": 44,
+          "personal_goal": "explore",
+          "personal_goal_age_s": 2.02665782
+        },
+        "phase": "play",
+        "last_action": "play_together",
+        "action_age_ms": 1902,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day",
+        "was_playing_together": true,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.453020871,
+        "memories": [
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 20,
+              "hunger": 0,
+              "fatigue": 63,
+              "social": 17,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 0,
+              "fatigue": 69,
+              "social": 8,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 137,
+            "sim_ms": 2407742,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "segment_id": 1712,
+      "interaction_id": 201,
+      "request_id": 1220,
+      "reply_status": "overridden",
+      "model_goal": "seek_food",
+      "previous_request": 1219,
+      "priority_goal": "none",
+      "together": true,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "play_together",
+      "selected": "play_together",
+      "executed": "play_together",
+      "source": "social_rule",
+      "reason": "mutual_consent",
+      "action_request": 0,
+      "phase": "play",
+      "after_tick": {
+        "x": 123.241379,
+        "y": 138.206711,
+        "heading": 0.503587961,
+        "speed": 0,
+        "hunger": 1.00780332,
+        "energy": 4.31556559,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.306632757,
+        "eaten": 44,
+        "personal_goal": "explore",
+        "personal_goal_age_s": 2.02665782
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15002,
+      "sim_ms": 3586912,
+      "actor": "Bear",
+      "kind": "exit",
+      "decision_id": 9693,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 123.241379,
+          "y": 138.206711,
+          "heading": 0.503587961,
+          "speed": 0,
+          "hunger": 1.02561581,
+          "energy": 4.30238867,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 0.4713341,
+          "eaten": 44,
+          "personal_goal": "explore",
+          "personal_goal_age_s": 3.12466693
+        },
+        "phase": "play",
+        "last_action": "play_together",
+        "action_age_ms": 3018,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day",
+        "was_playing_together": true,
+        "choice": "exit",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.434420884,
+        "memories": [
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 20,
+              "hunger": 0,
+              "fatigue": 63,
+              "social": 17,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 0,
+              "fatigue": 69,
+              "social": 8,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 137,
+            "sim_ms": 2407742,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 201,
+      "selected": "leave",
+      "sample": {
+        "candidate": "leave",
+        "probability": 0.102498166,
+        "roll": 0.0103110075,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15004,
+      "sim_ms": 3586912,
+      "actor": "Rabbit",
+      "kind": "begin",
+      "cue": "none",
+      "peer_expectation": -2.43179154,
+      "memory": {
+        "event_id": 201,
+        "sim_ms": 3586912,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 48,
+          "hunger": 0,
+          "fatigue": 0,
+          "social": 52,
+          "guess": "social",
+          "eat_level": 0,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15005,
+      "sim_ms": 3586912,
+      "actor": "Bear",
+      "kind": "leave",
+      "interaction_id": 201,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 36.4629021,
+      "together_ms": 3018,
+      "actor_state": {
+        "x": 123.241379,
+        "y": 138.206711,
+        "heading": 0.503587961,
+        "speed": 0,
+        "hunger": 1.02561581,
+        "energy": 4.30238867,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.4713341,
+        "eaten": 44,
+        "personal_goal": "explore",
+        "personal_goal_age_s": 3.12466693
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15009,
+      "sim_ms": 3586912,
+      "actor": "Bear",
+      "kind": "dispatch",
+      "request_id": 1221,
+      "uid": "a2ac0af7",
+      "context": 268,
+      "perceived": {
+        "x": 123.241379,
+        "y": 138.206711,
+        "heading": 0.503587961,
+        "speed": 0,
+        "hunger": 1.02561581,
+        "energy": 4.30238867,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.4713341,
+        "eaten": 44,
+        "personal_goal": "explore",
+        "personal_goal_age_s": 3.14227962
+      },
+      "encoded": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day"
+    }
+  },
+  {
+    "stream": "model_requests",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15013,
+      "sim_ms": 3586983,
+      "actor": "Bear",
+      "kind": "reply",
+      "request_id": 1221,
+      "uid": "a2ac0af7",
+      "requested_s": 3586.91235687,
+      "delivered_s": 3586.98314375,
+      "inference_ms": 57.176333,
+      "input": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food mid 11 friend near 11 bubble far 11 reef near 11 wall mid 5 last explore time day ->",
+      "input_tokens": [
+        1,
+        3,
+        32,
+        4,
+        32,
+        5,
+        35,
+        6,
+        31,
+        7,
+        31,
+        8,
+        39,
+        9,
+        33,
+        10,
+        13,
+        15,
+        36,
+        16,
+        31,
+        17,
+        24,
+        42,
+        18,
+        23,
+        42,
+        19,
+        25,
+        42,
+        20,
+        23,
+        42,
+        21,
+        24,
+        36,
+        27,
+        48,
+        28,
+        29,
+        53
+      ],
+      "raw_output": " seek_food urgency 4",
+      "output_tokens": [
+        44,
+        52,
+        35
+      ],
+      "goal": "seek_food",
+      "urgency": 4,
+      "confidence": 0.570753694,
+      "runner_up": "inspect_reef"
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15015,
+      "sim_ms": 3586983,
+      "actor": "Bear",
+      "kind": "action",
+      "decision_id": 9698,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 125.35041,
+          "y": 139.368729,
+          "heading": 0.503587961,
+          "speed": 34,
+          "hunger": 1.02676463,
+          "energy": 4.3009367,
+          "stress": 0,
+          "curiosity": 0.00566579308,
+          "bored": 0.481957465,
+          "eaten": 44,
+          "personal_goal": "explore",
+          "personal_goal_age_s": 3.21306634
+        },
+        "phase": "walk",
+        "last_action": "explore",
+        "action_age_ms": 71,
+        "alone": true,
+        "recovering_energy": false,
+        "perception_v4": "zone 1 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food near 11 friend near 11 bubble far 11 reef near 10 wall mid 5 last explore time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.433237493,
+        "memories": [
+          {
+            "event_id": 201,
+            "sim_ms": 3586912,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 20,
+              "hunger": 0,
+              "fatigue": 63,
+              "social": 17,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 0,
+              "fatigue": 69,
+              "social": 8,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "segment_id": 1716,
+      "interaction_id": 201,
+      "request_id": 1221,
+      "reply_status": "adopted",
+      "model_goal": "seek_food",
+      "previous_request": 1219,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "solitude",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "fresh_valid_reply",
+      "action_request": 1221,
+      "phase": "walk",
+      "after_tick": {
+        "x": 125.927887,
+        "y": 139.214859,
+        "heading": -0.26039198,
+        "speed": 34,
+        "hunger": 1.02704978,
+        "energy": 4.30057621,
+        "stress": 0,
+        "curiosity": 0.00522636296,
+        "bored": 0.00263658143,
+        "eaten": 44,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 0
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15026,
+      "sim_ms": 3588573,
+      "actor": "Bear",
+      "kind": "action",
+      "decision_id": 9706,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 177.598251,
+          "y": 125.447723,
+          "heading": -0.260390311,
+          "speed": 34,
+          "hunger": 1.05256283,
+          "energy": 4.26833487,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 0.128291979,
+          "eaten": 44,
+          "personal_goal": "seek_food",
+          "personal_goal_age_s": 1.59008729
+        },
+        "phase": "walk",
+        "last_action": "seek_food",
+        "action_age_ms": 1590,
+        "alone": true,
+        "recovering_energy": false,
+        "perception_v4": "zone 2 hunger 1 energy 4 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 0 food near 12 friend near 5 bubble mid 1 reef near 6 wall mid 9 last seek_food time day",
+        "was_playing_together": false,
+        "choice": "action",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.406737506,
+        "memories": [
+          {
+            "event_id": 201,
+            "sim_ms": 3586912,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 20,
+              "hunger": 0,
+              "fatigue": 63,
+              "social": 17,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 0,
+              "fatigue": 69,
+              "social": 8,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "segment_id": 1716,
+      "interaction_id": 201,
+      "request_id": 0,
+      "reply_status": "none",
+      "model_goal": "none",
+      "previous_request": 1221,
+      "priority_goal": "none",
+      "together": false,
+      "protect_meal": false,
+      "follow": null,
+      "social_goal": "solitude",
+      "selected": "seek_food",
+      "executed": "seek_food",
+      "source": "model",
+      "reason": "continue_goal",
+      "action_request": 1221,
+      "phase": "eat",
+      "after_tick": {
+        "x": 178.16832,
+        "y": 125.295837,
+        "heading": -0.26039061,
+        "speed": 34,
+        "hunger": 0.000281479239,
+        "energy": 5.26797915,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 0.123086542,
+        "eaten": 45,
+        "personal_goal": "seek_food",
+        "personal_goal_age_s": 1.59008729
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15028,
+      "sim_ms": 3588837,
+      "actor": "Rabbit",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -2.13585854,
+      "memory": {
+        "event_id": 201,
+        "sim_ms": 3586912,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 36,
+          "hunger": 26,
+          "fatigue": 0,
+          "social": 38,
+          "guess": "unknown",
+          "eat_level": 1,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15036,
+      "sim_ms": 3589188,
+      "actor": "Rabbit",
+      "kind": "revise",
+      "cue": "eat",
+      "peer_expectation": -1.7859447,
+      "memory": {
+        "event_id": 201,
+        "sim_ms": 3586912,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 19,
+          "hunger": 61,
+          "fatigue": 0,
+          "social": 20,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15078,
+      "sim_ms": 3598919,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "decision_id": 9747,
+      "uid": "149744e0",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 2,
+          "social": 8
+        },
+        "self": {
+          "x": 153.462921,
+          "y": 137.945953,
+          "heading": -3.08856177,
+          "speed": 0,
+          "hunger": 1.21658838,
+          "energy": 5.24187899,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 5.07224941,
+          "eaten": 13,
+          "personal_goal": "follow_friend",
+          "personal_goal_age_s": 20.3774223
+        },
+        "phase": "idle",
+        "last_action": "follow_friend",
+        "action_age_ms": 9924,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 2 hunger 1 energy 5 stress 0 curiosity 0 bold 2 social 8 stage adult trust 5 bored 5 food mid 7 friend near 12 bubble mid 6 reef near 12 wall mid 3 last follow_friend time day",
+        "was_playing_together": false,
+        "choice": "invite",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": -1.63268149,
+        "memories": [
+          {
+            "event_id": 201,
+            "sim_ms": 3586912,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 19,
+              "hunger": 61,
+              "fatigue": 0,
+              "social": 20,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 19,
+              "hunger": 61,
+              "fatigue": 0,
+              "social": 20,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 69,
+              "fatigue": 0,
+              "social": 8,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 19,
+              "hunger": 61,
+              "fatigue": 0,
+              "social": 20,
+              "guess": "hunger",
+              "eat_level": 2,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 48,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 52,
+              "guess": "social",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 202,
+      "selected": "invite",
+      "sample": {
+        "candidate": "invite",
+        "probability": 0.16371879,
+        "roll": 0.159253776,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15079,
+      "sim_ms": 3598919,
+      "actor": "Rabbit",
+      "kind": "invite",
+      "interaction_id": 202,
+      "target": "Bear",
+      "reason": "none",
+      "distance": 34.0000038,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 153.462921,
+        "y": 137.945953,
+        "heading": -3.08856177,
+        "speed": 0,
+        "hunger": 1.21658838,
+        "energy": 5.24187899,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 5.07224941,
+        "eaten": 13,
+        "personal_goal": "follow_friend",
+        "personal_goal_age_s": 20.3774223
+      },
+      "effects": {
+        "Bear": {
+          "remembered": false,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": false,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15080,
+      "sim_ms": 3598919,
+      "actor": "Rabbit",
+      "kind": "expired",
+      "cue": "none",
+      "peer_expectation": -1.63268149,
+      "memory": {
+        "event_id": 201,
+        "sim_ms": 3586912,
+        "actor_uid": "a2ac0af7",
+        "target_uid": "149744e0",
+        "outcome": "interrupted",
+        "peer_left": true,
+        "belief": {
+          "unknown": 19,
+          "hunger": 61,
+          "fatigue": 0,
+          "social": 20,
+          "guess": "hunger",
+          "eat_level": 2,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "decisions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15081,
+      "sim_ms": 3599373,
+      "actor": "Bear",
+      "kind": "respond",
+      "decision_id": 9748,
+      "uid": "a2ac0af7",
+      "training": {
+        "review_status": "unreviewed",
+        "teacher_label": null
+      },
+      "view": {
+        "personality": {
+          "bold": 8,
+          "social": 2
+        },
+        "self": {
+          "x": 119.510719,
+          "y": 136.143631,
+          "heading": 2.99473453,
+          "speed": 0,
+          "hunger": 0.17520313,
+          "energy": 5.12282848,
+          "stress": 0,
+          "curiosity": 0,
+          "bored": 1.48562384,
+          "eaten": 45,
+          "personal_goal": "inspect_reef",
+          "personal_goal_age_s": 9.88657856
+        },
+        "phase": "idle",
+        "last_action": "inspect_reef",
+        "action_age_ms": 2378,
+        "alone": false,
+        "recovering_energy": false,
+        "perception_v4": "zone 1 hunger 0 energy 5 stress 0 curiosity 0 bold 8 social 2 stage adult trust 5 bored 1 food mid 7 friend near 6 bubble far 6 reef near 6 wall mid 12 last inspect_reef time day",
+        "was_playing_together": false,
+        "choice": "respond",
+        "outgoing": {
+          "familiarity": 74,
+          "peer_trust": null
+        },
+        "peer_expectation": 0.226737499,
+        "memories": [
+          {
+            "event_id": 201,
+            "sim_ms": 3586912,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 200,
+            "sim_ms": 3551934,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 199,
+            "sim_ms": 3531830,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 198,
+            "sim_ms": 3511183,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 197,
+            "sim_ms": 3499658,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 196,
+            "sim_ms": 3492643,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 195,
+            "sim_ms": 3479950,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 194,
+            "sim_ms": 3457188,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 193,
+            "sim_ms": 3449370,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 192,
+            "sim_ms": 3422144,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 191,
+            "sim_ms": 3398058,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 190,
+            "sim_ms": 3369526,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 189,
+            "sim_ms": 3353383,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 188,
+            "sim_ms": 3334798,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 187,
+            "sim_ms": 3324834,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 186,
+            "sim_ms": 3307914,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 20,
+              "hunger": 0,
+              "fatigue": 63,
+              "social": 17,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 185,
+            "sim_ms": 3293561,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 184,
+            "sim_ms": 3284945,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 183,
+            "sim_ms": 3266285,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 182,
+            "sim_ms": 3257685,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 181,
+            "sim_ms": 3238037,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 23,
+              "hunger": 0,
+              "fatigue": 69,
+              "social": 8,
+              "guess": "fatigue",
+              "eat_level": 0,
+              "rest_level": 2
+            }
+          },
+          {
+            "event_id": 180,
+            "sim_ms": 3221692,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 179,
+            "sim_ms": 3205082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 178,
+            "sim_ms": 3195672,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 177,
+            "sim_ms": 3181772,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 176,
+            "sim_ms": 3173194,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 175,
+            "sim_ms": 3161193,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 174,
+            "sim_ms": 3144340,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 173,
+            "sim_ms": 3129537,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 172,
+            "sim_ms": 3095928,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 171,
+            "sim_ms": 3064033,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 170,
+            "sim_ms": 3051323,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 169,
+            "sim_ms": 3039335,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 168,
+            "sim_ms": 3022229,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 167,
+            "sim_ms": 3012905,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 166,
+            "sim_ms": 3000088,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "declined",
+            "peer_left": false,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 165,
+            "sim_ms": 2993082,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 164,
+            "sim_ms": 2981312,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 163,
+            "sim_ms": 2928290,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 54,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 46,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 162,
+            "sim_ms": 2913316,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 66,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 34,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 161,
+            "sim_ms": 2895854,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "interrupted",
+            "peer_left": true,
+            "belief": {
+              "unknown": 72,
+              "hunger": 0,
+              "fatigue": 0,
+              "social": 28,
+              "guess": "unknown",
+              "eat_level": 0,
+              "rest_level": 0
+            }
+          },
+          {
+            "event_id": 160,
+            "sim_ms": 2868184,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 159,
+            "sim_ms": 2854708,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 158,
+            "sim_ms": 2837059,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 157,
+            "sim_ms": 2824367,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 156,
+            "sim_ms": 2812925,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 155,
+            "sim_ms": 2800222,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 154,
+            "sim_ms": 2781961,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 153,
+            "sim_ms": 2769789,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 152,
+            "sim_ms": 2753736,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 151,
+            "sim_ms": 2743698,
+            "actor_uid": "149744e0",
+            "target_uid": "a2ac0af7",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 150,
+            "sim_ms": 2721602,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 149,
+            "sim_ms": 2710898,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 148,
+            "sim_ms": 2652492,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 147,
+            "sim_ms": 2633310,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 146,
+            "sim_ms": 2619723,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 145,
+            "sim_ms": 2588773,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 144,
+            "sim_ms": 2576052,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 143,
+            "sim_ms": 2536360,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 142,
+            "sim_ms": 2527174,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "completed",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 141,
+            "sim_ms": 2508294,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 140,
+            "sim_ms": 2458920,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 139,
+            "sim_ms": 2442748,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          },
+          {
+            "event_id": 138,
+            "sim_ms": 2427280,
+            "actor_uid": "a2ac0af7",
+            "target_uid": "149744e0",
+            "outcome": "interrupted",
+            "peer_left": false,
+            "belief": null
+          }
+        ]
+      },
+      "source": "social_rule",
+      "gate": "eligible",
+      "interaction_id": 202,
+      "selected": "decline",
+      "sample": {
+        "candidate": "decline",
+        "probability": 0.231111109,
+        "roll": 0.109822094,
+        "passed": true
+      }
+    }
+  },
+  {
+    "stream": "observations",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15082,
+      "sim_ms": 3599373,
+      "actor": "Rabbit",
+      "kind": "begin",
+      "cue": "none",
+      "peer_expectation": -2.12553072,
+      "memory": {
+        "event_id": 202,
+        "sim_ms": 3599373,
+        "actor_uid": "149744e0",
+        "target_uid": "a2ac0af7",
+        "outcome": "declined",
+        "peer_left": false,
+        "belief": {
+          "unknown": 48,
+          "hunger": 0,
+          "fatigue": 0,
+          "social": 52,
+          "guess": "social",
+          "eat_level": 0,
+          "rest_level": 0
+        }
+      }
+    }
+  },
+  {
+    "stream": "interactions",
+    "row": {
+      "run_id": "1797820776-208735000-13929",
+      "seq": 15083,
+      "sim_ms": 3599373,
+      "actor": "Bear",
+      "kind": "decline",
+      "interaction_id": 202,
+      "target": "Rabbit",
+      "reason": "wants_alone",
+      "distance": 34.0000038,
+      "together_ms": 0,
+      "actor_state": {
+        "x": 119.510719,
+        "y": 136.143631,
+        "heading": 2.99473453,
+        "speed": 0,
+        "hunger": 0.17520313,
+        "energy": 5.12282848,
+        "stress": 0,
+        "curiosity": 0,
+        "bored": 1.48562384,
+        "eaten": 45,
+        "personal_goal": "inspect_reef",
+        "personal_goal_age_s": 9.88657856
+      },
+      "effects": {
+        "Bear": {
+          "remembered": true,
+          "familiarity_delta": 0
+        },
+        "Rabbit": {
+          "remembered": true,
+          "familiarity_delta": 0
+        }
+      }
+    }
+  }
+]

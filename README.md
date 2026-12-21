@@ -1,5 +1,11 @@
 # pocket-tank 🐟
 
+> **Pocket Forest · Experiment 03**
+> 这个分支保留原版鱼缸，另有熊和兔子的桌面模拟器。进入 `sim/`，运行 `make fishsim check-forest`，
+> 再运行 `./fishsim --forest --social --bear-familiarity 10 --rabbit-familiarity 10`。按 D 查看调试面板。
+> [实验结论与已知问题](EXPERIMENT-03.md) · [运行与复现](sim/README.md#pocket-forest-experiment) · [认识对方的真实案例](docs/experiment-03/step-10-5/README.md)
+> 下方固件和安装说明对应上游 Pocket Tank。Pocket Forest 尚未移植到开发板。
+
 **A tiny language model keeps a fish tank alive on an $8 chip.**
 
 A 14-million-parameter transformer, distilled from a 26-billion-parameter

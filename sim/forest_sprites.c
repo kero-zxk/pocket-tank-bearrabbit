@@ -119,13 +119,19 @@ static sprite_step_t frame_at(const sprite_action_t *action, uint64_t elapsed_ms
     return (sprite_step_t){.frame = action->end_frame};
 }
 
-bool forest_sprite_draw(forest_sprites_t *sprites, int actor, phase_t phase, int x, int y, uint64_t now_ms) {
-    if (sprites->phase[actor] != phase) {
+bool forest_sprite_draw(forest_sprites_t *sprites, int actor, phase_t phase, bool joint_play, int x, int y, uint64_t now_ms) {
+    if (sprites->phase[actor] != phase || sprites->joint_play[actor] != joint_play) {
         sprites->phase[actor] = phase;
+        sprites->joint_play[actor] = joint_play;
         sprites->started_ms[actor] = now_ms;
     }
     const sprite_info_t *info = &sprite_info[actor];
-    sprite_step_t step = frame_at(&info->actions[phase], now_ms - sprites->started_ms[actor]);
+    const sprite_action_t *action = &info->actions[phase];
+    uint64_t elapsed_ms = now_ms - sprites->started_ms[actor];
+    // Replay a one-shot play clip throughout shared play. Preserve its solo playback.
+    if (joint_play && phase == PLAYING && !action->loop.count && action->once.duration_ms)
+        elapsed_ms %= action->once.duration_ms;
+    sprite_step_t step = frame_at(action, elapsed_ms);
     const SDL_Rect src = {step.frame * info->width, 0, info->width, info->height};
     const SDL_Rect dst = {x - info->anchor_x, y - info->anchor_y + step.dy, info->width, info->height};
     return SDL_BlitSurface(sprites->sheets[actor][phase], &src, sprites->canvas, &dst);

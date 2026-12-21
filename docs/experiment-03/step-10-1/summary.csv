@@ -1,0 +1,9 @@
+run,actor,replies,fresh,wait,follow,to_wait,to_follow,visible_step_back,invited_after_follow,invited_later
+s101,Bear,524,2,1,1,0,0,1,0,2
+s101,Rabbit,766,201,132,69,12,0,25,10,10
+s102,Bear,537,1,0,1,0,0,0,0,6
+s102,Rabbit,754,200,121,79,6,0,20,18,14
+s103,Bear,524,1,1,0,0,0,0,0,4
+s103,Rabbit,662,182,116,66,7,1,20,23,8
+s104,Bear,544,0,0,0,0,0,0,0,5
+s104,Rabbit,792,210,146,64,9,0,25,14,10

@@ -47,7 +47,9 @@ LDFLAGS := $(ARCH) $(SDL_LIBS) -lm
 
 APP_SRCS  := main.c selftest_link.c advisor_llm.c persist_port_sim.c net_port_sim.c ../common/tank.c ../common/update.c ../common/wifi_nets.c ../common/advanced.c ../common/shelf.c ../common/boot_show.c ../common/advisor.c ../common/render.c ../common/backgrounds.c ../common/icons.c ../common/icons4.c ../common/progression.c ../common/setup.c ../common/audio.c ../common/notice.c ../common/sounds.c ../common/battery.c ../common/passport.c ../common/link.c ../common/tank_link.c ../common/collection.c ../common/gift.c ../common/sdgift.c ../common/llm/q4_model.c ../common/llm/word_tok.c ../common/llm/advisor_core.c
 
-APP_SRCS  += forest.c forest_sprites.c
+APP_SRCS  += forest.c forest_history.c forest_attribution.c forest_interaction.c forest_decision.c \
+             forest_space.c forest_diet.c forest_hobby.c forest_peer_interest.c \
+             forest_recorder.c forest_panel.c forest_sprites.c
 APP_SRCS  += selftest_coll.c   # the visitor collection's pages (0.4)
 APP_SRCS  += ../common/vicons.c vicon_bench.c   # THE FISH CARD'S ICONS DRAWN IN CODE (0.4.4 item 8) and the big screens' 2x card; --vicon-bench, --selftest-vicons
 CFLAGS    += -DPT_SIM_SWITCHES   # (the sim alone: PT_CARD2X=0 turns the 2x card off, the control; PT_VICONS_REVEAL=1 lights every trait for pictures)
@@ -107,6 +109,34 @@ $(BUILD)/forest_sprites.o: $(BUILD)/forest_animations.inc
 $(BUILD)/forest_animations.inc: ../tools/gen_forest_animations.py $(FOREST_MANIFESTS)
 	@mkdir -p $(dir $@)
 	python3 $< $@ $(FOREST_MANIFESTS)
+
+# Run the nine small rule tests independently of the full simulator suite.
+FOREST_CHECKS := check-forest-relationships check-forest-memory check-forest-interaction \
+                 check-forest-decision check-forest-attribution check-forest-space \
+                 check-forest-diet check-forest-hobby check-forest-peer-interest
+FOREST_HISTORY := $(BUILD)/forest_history.o $(BUILD)/forest_attribution.o
+FOREST_SOCIAL := $(FOREST_HISTORY) $(BUILD)/forest_interaction.o
+
+.PHONY: check-forest $(FOREST_CHECKS)
+check-forest: $(FOREST_CHECKS)
+
+$(BUILD)/selftest_forest_relationships $(BUILD)/selftest_forest_memory: $(FOREST_HISTORY)
+$(BUILD)/selftest_forest_interaction $(BUILD)/selftest_forest_attribution: $(FOREST_SOCIAL)
+$(BUILD)/selftest_forest_decision: $(BUILD)/forest_decision.o
+$(BUILD)/selftest_forest_space: $(BUILD)/forest_space.o
+$(BUILD)/selftest_forest_diet: $(BUILD)/forest_diet.o $(BUILD)/forest_decision.o
+$(BUILD)/selftest_forest_hobby: $(BUILD)/forest_hobby.o $(BUILD)/forest_decision.o $(FOREST_SOCIAL)
+$(BUILD)/selftest_forest_peer_interest: $(BUILD)/forest_peer_interest.o $(FOREST_SOCIAL)
+
+$(BUILD)/selftest_forest_%: selftest_forest_%.c
+	$(CC) $(filter-out -MMD -MP,$(CFLAGS)) -UNDEBUG $^ -lm -o $@
+
+# The public CLI spells peer-interest with a hyphen, the file uses an underscore.
+$(filter-out check-forest-peer-interest,$(FOREST_CHECKS)): check-forest-%: $(BUILD)/selftest_forest_%
+	./$<
+
+check-forest-peer-interest: $(BUILD)/selftest_forest_peer_interest
+	./$<
 
 SELFTESTS := --selftest-jelly --selftest-jelly-shelf --selftest --selftest-hunger --selftest-shop --selftest-battery \
              --selftest-pop --selftest-card --selftest-fishmore --selftest-keeper --selftest-fry --selftest-sleep --selftest-tend --selftest-llm \
